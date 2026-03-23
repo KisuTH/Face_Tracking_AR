@@ -1,0 +1,145 @@
+- !<AssetImportMetadata/593eb2ec-7661-4ff9-8379-8d2082c6d503>
+  ImportedAssetIds:
+    .hidden/Primo.001: !<reference> be7101c5-1de0-4d04-bed7-31151aee5568
+    1ab064934892343f: !<reference> 0bda28c4-a75b-4ae6-8c4a-993cc5f25952
+    4e6c8797971782b8: !<reference> a1c210b9-d919-4175-a2db-c6f8d8e43084
+    624f6792bd6e379e: !<reference> 61c8e497-01ba-4f20-af5d-9d58fe6548b8
+    64be0a823fe907d2: !<reference> a8e94f87-d635-45e1-91aa-391319b05ffa
+    7a0dd5cd69df73fa: !<reference> 6d9e4428-91b4-4626-ac9f-08ae6f8fb7db
+    Materials/Primo.001: !<reference> ae68e4e5-f0d4-4ea7-8639-81f898d6b12a
+    Materials/Primo.001|Primo.001|GraphPassInfo: !<reference> 731179d3-488c-42cc-92c2-2b1ee0236de1
+    Meshes/Mesh.023: !<reference> 40f07635-aa06-4f74-bb57-6a5a4a17e723
+    Scene: !<reference> 8face087-bd7e-4053-b9bd-b27d3bce7d76
+    dc34ca9210b8956d: !<reference> e9fd76f0-901b-4f42-98fb-b1ed122a1117
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 8face087-bd7e-4053-b9bd-b27d3bce7d76
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 3fd6350c-ce17-4e9b-aa66-e3ce8dd48495
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBased
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<SingleCompressionSettings>
+        CompressorName: None
+        CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/0bda28c4-a75b-4ae6-73b5-66c33a0da6ad>
+  PrefabRemaps:
+    []
+  Name: Genshin_Impact_Primo_Mora_Stardust_by_Alexz_art
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.194544, y: -0.000791, z: -0.000131}
+    Rotation: {x: 90.000000, y: -0.000000, z: 0.000000}
+    Scale: {x: 0.010000, y: 0.010000, z: 0.010000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a8e94f87-d635-45e1-6e55-c6ece64fa005
+  Components:
+    []
+- !<ObjectPrefabAssetData/3fd6350c-ce17-4e9b-aa66-e3ce8dd48495>
+  Prototype: !<ObjectOwner/a38a9841-404b-4d50-bae1-4f8a773901aa>
+    PackagePath: ""
+    objects:
+      - !<own> 6d9e4428-91b4-4626-5360-f75190704824
+- !<SceneObject/61c8e497-01ba-4f20-50a2-62a7019ab747>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a1c210b9-d919-4175-5d24-3907271bcf7b
+  Components:
+    []
+- !<SceneObject/6d9e4428-91b4-4626-5360-f75190704824>
+  PrefabRemaps:
+    []
+  Name: Mora2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 61c8e497-01ba-4f20-50a2-62a7019ab747
+  Components:
+    []
+- !<SceneObject/a1c210b9-d919-4175-5d24-3907271bcf7b>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0bda28c4-a75b-4ae6-73b5-66c33a0da6ad
+  Components:
+    []
+- !<SceneObject/a8e94f87-d635-45e1-6e55-c6ece64fa005>
+  PrefabRemaps:
+    []
+  Name: Primogem_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.574371, y: 0.013073, z: -0.079082}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e9fd76f0-901b-4f42-6704-4e12edd5eee8
+- !<RenderMeshVisual/e9fd76f0-901b-4f42-6704-4e12edd5eee8>
+  PrefabRemaps:
+    []
+  Name: Mesh.023
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ae68e4e5-f0d4-4ea7-8639-81f898d6b12a
+  Mesh: !<reference> 40f07635-aa06-4f74-bb57-6a5a4a17e723
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

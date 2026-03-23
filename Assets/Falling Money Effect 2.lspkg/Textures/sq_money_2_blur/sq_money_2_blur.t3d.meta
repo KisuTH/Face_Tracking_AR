@@ -1,0 +1,30 @@
+- !<AssetImportMetadata/8278ad72-434b-0bd5-e84e-a41408018432>
+  ImportedAssetIds:
+    AnimatedTexture: !<reference> 50606f6d-f15b-4a66-8ff8-63f21b25b8e6
+    2_normal_money_loop_0_0.png: !<reference> fcd61f4d-adc8-4c4c-9ccc-753f0fca07a9
+  ImporterName: LensAnimationImporter
+  PrimaryAsset: !<reference> 50606f6d-f15b-4a66-8ff8-63f21b25b8e6
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CannotBeUnpackedTransparent
+  ExtraData:
+    AssetLibraryId: 01HmaMghgn6kl8MYhpQuJT
+  AssetDataMap:
+    AnimatedTexture: !<own> 7cf342d2-7783-44a3-aad5-69d4cd821f62
+  DependentFiles:
+    - 2_normal_money_loop_0_0.png
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<SingleCompressionSettings>
+    CompressorName: None
+    CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AnimatedTextureData/7cf342d2-7783-44a3-aad5-69d4cd821f62>
+  AutoPlay: true
+  Reversed: false
+  PingPong: false
+  CurrentSequence: default
+  KeyFramesData:
+    default:
+      - time: 0.000000
+        value: 0
+      - time: 1.000000
+        value: 25

@@ -1,0 +1,30 @@
+- !<AssetImportMetadata/ef18ff15-7692-7b64-468e-aa6a4f152aac>
+  ImportedAssetIds:
+    AnimatedTexture: !<reference> 2eccba13-860a-4c57-baf6-98417d2de5a2
+    atlas_0.png: !<reference> 50e3a040-6a46-4749-874e-715e00784ad4
+  ImporterName: LensAnimationImporter
+  PrimaryAsset: !<reference> 2eccba13-860a-4c57-baf6-98417d2de5a2
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CannotBeUnpackedTransparent
+  ExtraData:
+    AssetLibraryId: 01HmaMghgn6kl8MYhpQuJT
+  AssetDataMap:
+    AnimatedTexture: !<own> 778f6171-f9b7-407f-8775-f2396dfd0976
+  DependentFiles:
+    - atlas_0.png
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<SingleCompressionSettings>
+    CompressorName: None
+    CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AnimatedTextureData/778f6171-f9b7-407f-8775-f2396dfd0976>
+  AutoPlay: true
+  Reversed: false
+  PingPong: false
+  CurrentSequence: default
+  KeyFramesData:
+    default:
+      - time: 0.000000
+        value: 0
+      - time: 1.000000
+        value: 25

@@ -1,0 +1,298 @@
+- !<AssetImportMetadata/dd42dbd3-1185-4473-b5d9-4721c438b6b2>
+  ImportedAssetIds:
+    .hidden/Material__29: !<reference> 2e4f193f-c20a-4f1f-87a9-cfd08681dcdb
+    6219d73ae8e2a78e: !<reference> b58e3449-265f-445f-b989-23e5530327d7
+    624f6792bd6e379e: !<reference> 922d80ad-c569-49df-9c5c-21e1f79865d7
+    6b7ed2e624065339: !<reference> aab1de2a-e673-4533-bc68-364526f5a3b6
+    7a0dd5cd69df73fa: !<reference> 1f70edf0-4875-490e-91dc-0a27c6527b20
+    83437620bbb97154: !<reference> f5c1158d-f435-4b69-bb5a-a556c647ed26
+    9e9737d7b6fbdedc: !<reference> 92c82b28-cf09-4d93-babf-bf7025798e00
+    Materials/Material__29: !<reference> 9dedc6c3-7b98-4797-a43c-52633aa3021f
+    Materials/Material__29|Material__29|GraphPassInfo: !<reference> c955c501-1352-4c91-bc99-e81614a93c94
+    Materials/Material__30: !<reference> e556585d-b958-4bd7-adec-33e6266e6904
+    Materials/Material__30|Material__30|GraphPassInfo: !<reference> 057fd567-1e61-4b31-a2ac-31f3f4c7899d
+    Materials/Material__31: !<reference> d039aa16-f4fd-4f9d-8842-01ef57f778e7
+    Materials/Material__31|Material__31|GraphPassInfo: !<reference> c3a17965-8199-4601-93a0-70029b34daa1
+    Materials/Material__32: !<reference> fca72688-5db7-4c67-8907-06d77c51581e
+    Materials/Material__32|Material__32|GraphPassInfo: !<reference> be7146e5-fb66-4150-839e-65925633beb3
+    Meshes/Object_0: !<reference> 5c0a1fce-314d-4d57-a51a-ebee697fe690
+    Meshes/Object_1: !<reference> 53237e34-257b-472e-a38d-d55c7e51b9f5
+    Meshes/Object_2: !<reference> 40f0db2e-5719-4586-9881-23dbdbe00380
+    Meshes/Object_3: !<reference> d3006a77-d6db-48e2-a1c3-001379e75abe
+    Scene: !<reference> 5698b74f-1ac8-4f6e-8fe3-6c49f50a0e14
+    Textures/Material__29_baseColor: !<reference> 6adda3f8-7dd3-4d09-943a-6e32271ccdb5
+    Textures/Material__30_baseColor: !<reference> 6e38f072-c02f-464e-a7d1-4c7b4476efb9
+    Textures/Material__31_baseColor: !<reference> 65e9665e-afcf-4980-ad16-60a3a78f5a25
+    Textures/Material__32_baseColor: !<reference> 0c3153b3-926f-42f6-a4e6-81431d0e4bb2
+    a6f2ee52f481ac18: !<reference> fbb4689a-a0a3-49ca-95b5-210c8ca59d1b
+    a9c262fbb7130c09: !<reference> d7d52029-6f17-47d4-9f92-38217de18fd3
+    cab23852c996c5ff: !<reference> 587b758d-c6e1-4ac4-8f4a-13b3af95dfab
+    d95948e7b1d61c32: !<reference> 77d47b4e-229b-4cea-8b3f-34e1d6485ad6
+    e5b0653ef7e4a9ec: !<reference> b299848f-8441-45f8-a730-e143f9556721
+    f26c4beaf2890b91: !<reference> cde6bca9-1bbf-42d6-8253-a97d3a48c7d5
+    fe19e7fcb31a9872: !<reference> d9b8439b-a8d9-4a03-b21d-e17733ee8183
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 5698b74f-1ac8-4f6e-8fe3-6c49f50a0e14
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> deee2187-4894-4d68-8036-ea3813b46119
+  DependentFiles:
+    - scene.bin
+    - textures/Material__29_baseColor.png
+    - textures/Material__30_baseColor.png
+    - textures/Material__31_baseColor.png
+    - textures/Material__32_baseColor.png
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBased
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<SingleCompressionSettings>
+        CompressorName: None
+        CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+      Performance Compression: !<SingleCompressionSettings>
+        CompressorName: Performance
+        CompressionSettings: !<TextureCompressionMipmapSettings>
+          Level: Medium
+          Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/1f70edf0-4875-490e-6e23-f5d839ad84df>
+  PrefabRemaps:
+    []
+  Name: scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 922d80ad-c569-49df-63a3-de1e08679a28
+  Components:
+    []
+- !<SceneObject/587b758d-c6e1-4ac4-70b5-ec4c506a2054>
+  PrefabRemaps:
+    []
+  Name: Object_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b299848f-8441-45f8-58cf-1ebc06aa98de
+- !<SceneObject/77d47b4e-229b-4cea-74c0-cb1e29b7a529>
+  PrefabRemaps:
+    []
+  Name: Paimon.obj.cleaner.materialmerger.gles
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 92c82b28-cf09-4d93-4540-408fda8671ff
+    - !<own> 587b758d-c6e1-4ac4-70b5-ec4c506a2054
+    - !<own> d9b8439b-a8d9-4a03-4de2-1e88cc117e7c
+    - !<own> d7d52029-6f17-47d4-606d-c7de821e702c
+  Components:
+    []
+- !<SceneObject/922d80ad-c569-49df-63a3-de1e08679a28>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b58e3449-265f-445f-4676-dc1aacfcd828
+  Components:
+    []
+- !<SceneObject/92c82b28-cf09-4d93-4540-408fda8671ff>
+  PrefabRemaps:
+    []
+  Name: Object_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> cde6bca9-1bbf-42d6-7dac-5682c5b7382a
+- !<RenderMeshVisual/aab1de2a-e673-4533-4397-c9bad90a5c49>
+  PrefabRemaps:
+    []
+  Name: Object_3
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fca72688-5db7-4c67-8907-06d77c51581e
+  Mesh: !<reference> d3006a77-d6db-48e2-a1c3-001379e75abe
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/b299848f-8441-45f8-58cf-1ebc06aa98de>
+  PrefabRemaps:
+    []
+  Name: Object_1
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e556585d-b958-4bd7-adec-33e6266e6904
+  Mesh: !<reference> 53237e34-257b-472e-a38d-d55c7e51b9f5
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b58e3449-265f-445f-4676-dc1aacfcd828>
+  PrefabRemaps:
+    []
+  Name: Sketchfab_Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f5c1158d-f435-4b69-44a5-5aa939b812d9
+  Components:
+    []
+- !<RenderMeshVisual/cde6bca9-1bbf-42d6-7dac-5682c5b7382a>
+  PrefabRemaps:
+    []
+  Name: Object_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9dedc6c3-7b98-4797-a43c-52633aa3021f
+  Mesh: !<reference> 5c0a1fce-314d-4d57-a51a-ebee697fe690
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d7d52029-6f17-47d4-606d-c7de821e702c>
+  PrefabRemaps:
+    []
+  Name: Object_5
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> aab1de2a-e673-4533-4397-c9bad90a5c49
+- !<SceneObject/d9b8439b-a8d9-4a03-4de2-1e88cc117e7c>
+  PrefabRemaps:
+    []
+  Name: Object_4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> fbb4689a-a0a3-49ca-6a4a-def3735a62e4
+- !<ObjectPrefabAssetData/deee2187-4894-4d68-8036-ea3813b46119>
+  Prototype: !<ObjectOwner/4532b53a-b0b7-41ff-a037-3f1dcf4eb06a>
+    PackagePath: ""
+    objects:
+      - !<own> 1f70edf0-4875-490e-6e23-f5d839ad84df
+- !<SceneObject/f5c1158d-f435-4b69-44a5-5aa939b812d9>
+  PrefabRemaps:
+    []
+  Name: Sketchfab_model
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: -90.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 77d47b4e-229b-4cea-74c0-cb1e29b7a529
+  Components:
+    []
+- !<RenderMeshVisual/fbb4689a-a0a3-49ca-6a4a-def3735a62e4>
+  PrefabRemaps:
+    []
+  Name: Object_2
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d039aa16-f4fd-4f9d-8842-01ef57f778e7
+  Mesh: !<reference> 40f0db2e-5719-4586-9881-23dbdbe00380
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

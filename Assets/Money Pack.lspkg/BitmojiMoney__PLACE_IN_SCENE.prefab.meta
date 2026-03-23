@@ -1,0 +1,557 @@
+- !<AssetImportMetadata/b8c39345-e6c6-eb0e-14e4-57f36f48aa7d>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 7d19437e-c208-423b-8373-b9e94c56883e
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 7d19437e-c208-423b-8373-b9e94c56883e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    AssetLibraryId: Gd4aNgCFqbIrYPitiBuR4
+  AssetDataMap:
+    ObjectPrefab: !<own> 7389d97b-9fed-4b8d-84e5-39cf06b71688
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<RenderMeshVisual/009110b0-7f82-478d-62f8-f1aa222f37e4>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 5cd74723-ac9a-4bbb-a09b-7b5e661fa796
+  Mesh: !<reference> 232e045d-21ea-4ba1-ab36-b67bdb0dcd45
+  Skin: !<reference> 701e391f-e88b-4291-5908-4a8e19b05e1d
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/020ffd9d-fc02-4b71-7571-0bb092cd4c13>
+  PrefabRemaps:
+    []
+  Name: bind_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8eed6296-d741-44e5-6d9a-03c9fcf05e2e
+    - !<own> 1928bc3a-7f1e-4e00-46bc-77bed749fbaf
+  Components:
+    []
+- !<SceneObject/061163ba-d4c1-486c-493f-0da3e3a2ff71>
+  PrefabRemaps:
+    []
+  Name: bind_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d1e7897b-4e4e-45ab-7a73-dd885d56140b
+  Components:
+    []
+- !<SceneObject/1928bc3a-7f1e-4e00-46bc-77bed749fbaf>
+  PrefabRemaps:
+    []
+  Name: C_stack_A_bind_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 3.108496, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<RenderMeshVisual/1f572582-086f-4dfe-58d2-cf5235597b6e>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> bac447a5-4eb2-4398-a52c-9559a317399d
+  Mesh: !<reference> ada35e6f-650c-4442-b960-a43044cec815
+  Skin: !<reference> 23f0f3b4-f2db-49d3-5909-32eea6ee9ae9
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<Skin/23f0f3b4-f2db-49d3-5909-32eea6ee9ae9>
+  PrefabRemaps:
+    []
+  Name: component_2
+  Enabled: true
+  skinBones:
+    C_base_bind_JNT: !<reference> 4cc7167a-9a2a-4625-72aa-e9d4a23848a9
+    C_creditcard_GEO: !<reference> 47cfae70-023b-4734-7156-3e96b26d8ff2
+    PROP: !<reference> 6ffc73e6-f83a-4773-6a20-346750d77294
+    bind_GRP: !<reference> 88fdec70-5db3-4ff2-5b2e-daab27227d44
+    credit_card_bindrig: !<reference> e1e15f90-f0af-4c5d-441a-8f38e53488c1
+    creditcard_GRP: !<reference> 9ab25b78-349f-43d4-63f4-998fdb53cadd
+    geo_GRP: !<reference> f00a2fac-816e-4d19-7982-209cea3e0b7e
+    rig_GRP: !<reference> 81368d76-f050-4640-62d3-c6ffe4b4f2a5
+- !<SceneObject/2e5f4ca9-5842-4b62-4c10-777082cd2d21>
+  PrefabRemaps:
+    []
+  Name: rig_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 061163ba-d4c1-486c-493f-0da3e3a2ff71
+  Components:
+    []
+- !<SceneObject/30e77bd7-262b-42fe-7685-1edb37dec39b>
+  PrefabRemaps:
+    []
+  Name: BitmojiMoney__PLACE_IN_SCENE
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e1e15f90-f0af-4c5d-441a-8f38e53488c1
+    - !<own> b905aa74-67c7-4da6-7afb-5c25d2091ee6
+    - !<own> d4592788-1ca2-42ba-58a7-9c073de13364
+  Components:
+    []
+- !<SceneObject/377a57e2-d332-4370-48b9-17edc17638fc>
+  PrefabRemaps:
+    []
+  Name: banknotes_stack_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d160a820-e5a1-4890-4d7d-48959d4c7099
+    - !<own> 9fb0ad13-aa4b-4a43-7335-f504fba90988
+  Components:
+    []
+- !<Skin/408d0a32-f004-42c7-4072-46d3fb3e9286>
+  PrefabRemaps:
+    []
+  Name: component_2
+  Enabled: true
+  skinBones:
+    C_coin_GEO: !<reference> 7b56efb4-17e2-4f34-70fb-7acebacdc315
+    C_coin_bind_JNT: !<reference> d1e7897b-4e4e-45ab-7a73-dd885d56140b
+    PROP: !<reference> 97c1b98c-9cd9-4264-6441-c5bf1d936cdf
+    bind_GRP: !<reference> 061163ba-d4c1-486c-493f-0da3e3a2ff71
+    coin_GRP: !<reference> d4651980-073f-4a65-70dd-cf7d157e0899
+    coin_bindrig: !<reference> d4592788-1ca2-42ba-58a7-9c073de13364
+    geo_GRP: !<reference> e3830754-7d42-4087-47b8-6ced937e9f96
+    rig_GRP: !<reference> 2e5f4ca9-5842-4b62-4c10-777082cd2d21
+- !<SceneObject/47cfae70-023b-4734-7156-3e96b26d8ff2>
+  PrefabRemaps:
+    []
+  Name: C_creditcard_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1f572582-086f-4dfe-58d2-cf5235597b6e
+- !<SceneObject/4cc7167a-9a2a-4625-72aa-e9d4a23848a9>
+  PrefabRemaps:
+    []
+  Name: C_base_bind_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.034671, y: 0.000000, z: -0.005460}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.998063, y: 0.998063, z: 0.998063}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<RenderMeshVisual/67cfb08d-84fa-4da3-48a1-84a1d82c1232>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> cebb90f4-40ff-4684-baf5-d509e904dbc4
+  Mesh: !<reference> f3af9106-bd00-4115-9f9e-3e11d52acac9
+  Skin: !<reference> 408d0a32-f004-42c7-4072-46d3fb3e9286
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6ffc73e6-f83a-4773-6a20-346750d77294>
+  PrefabRemaps:
+    []
+  Name: PROP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f00a2fac-816e-4d19-7982-209cea3e0b7e
+    - !<own> 81368d76-f050-4640-62d3-c6ffe4b4f2a5
+  Components:
+    []
+- !<Skin/701e391f-e88b-4291-5908-4a8e19b05e1d>
+  PrefabRemaps:
+    []
+  Name: component_4
+  Enabled: true
+  skinBones:
+    C_stack_A_GEO: !<reference> d160a820-e5a1-4890-4d7d-48959d4c7099
+    C_stack_A_bind_JNT: !<reference> 1928bc3a-7f1e-4e00-46bc-77bed749fbaf
+    C_stack_B_GEO: !<reference> 9fb0ad13-aa4b-4a43-7335-f504fba90988
+    C_stack_B_bind_JNT: !<reference> 8eed6296-d741-44e5-6d9a-03c9fcf05e2e
+    PROP: !<reference> 7b0b33d1-d57b-4e0d-7232-362391d1f61d
+    banknotes_stack_GRP: !<reference> 377a57e2-d332-4370-48b9-17edc17638fc
+    banknotes_stack_bindrig: !<reference> b905aa74-67c7-4da6-7afb-5c25d2091ee6
+    bind_GRP: !<reference> 020ffd9d-fc02-4b71-7571-0bb092cd4c13
+    geo_GRP: !<reference> d37d7d6d-afbf-416d-51da-8cbc8aebc91f
+    rig_GRP: !<reference> a305b17b-7081-4da4-7e4e-5c9fab63a8b8
+- !<ObjectPrefabAssetData/7389d97b-9fed-4b8d-84e5-39cf06b71688>
+  Prototype: !<ObjectOwner/f1e22198-b315-42a9-986b-82a6171b13d7>
+    PackagePath: ""
+    objects:
+      - !<own> 30e77bd7-262b-42fe-7685-1edb37dec39b
+- !<SceneObject/7b0b33d1-d57b-4e0d-7232-362391d1f61d>
+  PrefabRemaps:
+    []
+  Name: PROP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d37d7d6d-afbf-416d-51da-8cbc8aebc91f
+    - !<own> a305b17b-7081-4da4-7e4e-5c9fab63a8b8
+  Components:
+    []
+- !<SceneObject/7b56efb4-17e2-4f34-70fb-7acebacdc315>
+  PrefabRemaps:
+    []
+  Name: C_coin_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 67cfb08d-84fa-4da3-48a1-84a1d82c1232
+- !<SceneObject/81368d76-f050-4640-62d3-c6ffe4b4f2a5>
+  PrefabRemaps:
+    []
+  Name: rig_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 88fdec70-5db3-4ff2-5b2e-daab27227d44
+  Components:
+    []
+- !<SceneObject/88fdec70-5db3-4ff2-5b2e-daab27227d44>
+  PrefabRemaps:
+    []
+  Name: bind_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4cc7167a-9a2a-4625-72aa-e9d4a23848a9
+  Components:
+    []
+- !<SceneObject/8eed6296-d741-44e5-6d9a-03c9fcf05e2e>
+  PrefabRemaps:
+    []
+  Name: C_stack_B_bind_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/97c1b98c-9cd9-4264-6441-c5bf1d936cdf>
+  PrefabRemaps:
+    []
+  Name: PROP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e3830754-7d42-4087-47b8-6ced937e9f96
+    - !<own> 2e5f4ca9-5842-4b62-4c10-777082cd2d21
+  Components:
+    []
+- !<SceneObject/9ab25b78-349f-43d4-63f4-998fdb53cadd>
+  PrefabRemaps:
+    []
+  Name: creditcard_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 47cfae70-023b-4734-7156-3e96b26d8ff2
+  Components:
+    []
+- !<SceneObject/9fb0ad13-aa4b-4a43-7335-f504fba90988>
+  PrefabRemaps:
+    []
+  Name: C_stack_B_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e8aa69b6-c1d4-402c-5544-79562fcfa609
+- !<SceneObject/a305b17b-7081-4da4-7e4e-5c9fab63a8b8>
+  PrefabRemaps:
+    []
+  Name: rig_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 020ffd9d-fc02-4b71-7571-0bb092cd4c13
+  Components:
+    []
+- !<SceneObject/b905aa74-67c7-4da6-7afb-5c25d2091ee6>
+  PrefabRemaps:
+    []
+  Name: banknotes_stack_bindrig
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 1.570143, z: 0.000000}
+    Rotation: {x: 96.073639, y: -0.000000, z: 0.000000}
+    Scale: {x: 0.540320, y: 0.540320, z: 0.540320}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7b0b33d1-d57b-4e0d-7232-362391d1f61d
+  Components:
+    - !<own> 701e391f-e88b-4291-5908-4a8e19b05e1d
+- !<SceneObject/d160a820-e5a1-4890-4d7d-48959d4c7099>
+  PrefabRemaps:
+    []
+  Name: C_stack_A_GEO
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 009110b0-7f82-478d-62f8-f1aa222f37e4
+- !<SceneObject/d1e7897b-4e4e-45ab-7a73-dd885d56140b>
+  PrefabRemaps:
+    []
+  Name: C_coin_bind_JNT
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: -0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
+- !<SceneObject/d37d7d6d-afbf-416d-51da-8cbc8aebc91f>
+  PrefabRemaps:
+    []
+  Name: geo_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 377a57e2-d332-4370-48b9-17edc17638fc
+  Components:
+    []
+- !<SceneObject/d4592788-1ca2-42ba-58a7-9c073de13364>
+  PrefabRemaps:
+    []
+  Name: coin_bindrig
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 13.000000, y: 1.499376, z: 0.000000}
+    Rotation: {x: 79.751297, y: 7.515650, z: -14.579559}
+    Scale: {x: 1.299114, y: 1.299114, z: 1.299114}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 97c1b98c-9cd9-4264-6441-c5bf1d936cdf
+  Components:
+    - !<own> 408d0a32-f004-42c7-4072-46d3fb3e9286
+- !<SceneObject/d4651980-073f-4a65-70dd-cf7d157e0899>
+  PrefabRemaps:
+    []
+  Name: coin_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7b56efb4-17e2-4f34-70fb-7acebacdc315
+  Components:
+    []
+- !<SceneObject/e1e15f90-f0af-4c5d-441a-8f38e53488c1>
+  PrefabRemaps:
+    []
+  Name: credit_card_bindrig
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -13.000000, y: 2.527895, z: 0.000000}
+    Rotation: {x: 85.110939, y: -6.030261, z: -13.837132}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6ffc73e6-f83a-4773-6a20-346750d77294
+  Components:
+    - !<own> 23f0f3b4-f2db-49d3-5909-32eea6ee9ae9
+- !<SceneObject/e3830754-7d42-4087-47b8-6ced937e9f96>
+  PrefabRemaps:
+    []
+  Name: geo_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d4651980-073f-4a65-70dd-cf7d157e0899
+  Components:
+    []
+- !<RenderMeshVisual/e8aa69b6-c1d4-402c-5544-79562fcfa609>
+  PrefabRemaps:
+    []
+  Name: component_2
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 5cd74723-ac9a-4bbb-a09b-7b5e661fa796
+  Mesh: !<reference> 2051e1a6-490d-4bb0-b326-b262303934ab
+  Skin: !<reference> 701e391f-e88b-4291-5908-4a8e19b05e1d
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f00a2fac-816e-4d19-7982-209cea3e0b7e>
+  PrefabRemaps:
+    []
+  Name: geo_GRP
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9ab25b78-349f-43d4-63f4-998fdb53cadd
+  Components:
+    []

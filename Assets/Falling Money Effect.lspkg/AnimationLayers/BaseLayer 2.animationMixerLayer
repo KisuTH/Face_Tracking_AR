@@ -1,0 +1,17 @@
+- !<AnimationMixerLayer/685d1749-c8a2-442a-b39c-64960d32e4a5>
+  PackagePath: ""
+  Layer: BaseLayer
+  Name: BaseLayer
+  Weight: 1.000000
+  SpeedRatio: 1.000000
+  From: 0.000000
+  To: 142.000000
+  Offset: 100.000000
+  FPS: 30.000000
+  NumCycles: -1
+  Reversed: false
+  Disabled: false
+  PostInfinity: Cycle
+  BlendMode: Additive
+  ScaleMode: Multiply
+  RangeType: FrameIndex

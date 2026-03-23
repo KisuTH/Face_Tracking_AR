@@ -1,0 +1,2129 @@
+- !<AssetImportMetadata/4c3dc974-0f53-cef2-6a4e-a192b74988cd>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 131d24be-5491-4cd8-a9f9-c961bb2c3879
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 131d24be-5491-4cd8-a9f9-c961bb2c3879
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    AssetLibraryId: 6PRjMkRomohx9pAIUDyh2L
+  AssetDataMap:
+    ObjectPrefab: !<own> 13382994-aded-409d-badc-bf5df728710a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/00d154a6-de81-49f7-4391-72a665e6a111>
+  PrefabRemaps:
+    []
+  Name: FlowerPaddle_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 35.368206, y: 26.395504, z: -69.259575}
+    Rotation: {x: -180.000000, y: 0.000000, z: 108.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6f3f3648-0d1e-4659-60dd-871a76370640
+- !<SceneObject/019d4fa3-3dba-4a15-7cc7-801403c88634>
+  PrefabRemaps:
+    []
+  Name: "Flower02  [REPLACE_ME]"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0fd093f2-15c5-46f3-5b66-72efb53c8c2f
+  Components:
+    []
+- !<RenderMeshVisual/01fe3af5-7d1a-4623-6422-5b4171be2685>
+  PrefabRemaps:
+    []
+  Name: component_126
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> de0585e1-db67-438a-8b57-ddd149862338
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/01ff77a2-7849-4c70-488f-c50af4f550a4>
+  PrefabRemaps:
+    []
+  Name: component_124
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> cd821e83-5ffb-4d1f-8b7d-ad102f885093
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/03c4db3c-2c81-4605-41c8-52dd3790ab02>
+  PrefabRemaps:
+    []
+  Name: GrassHolder4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -598.353638, y: -1101.756104, z: 799.632446}
+    Rotation: {x: -7.687217, y: -17.897207, z: 23.712248}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9338bf98-028c-4bb0-5d8a-ffa76d838477
+  Components:
+    []
+- !<SceneObject/03e0599a-dcfe-4227-7a42-379f12043dda>
+  PrefabRemaps:
+    []
+  Name: FlowerPaddle_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -13.098593, y: -42.143322, z: -69.259575}
+    Rotation: {x: -180.000000, y: 0.000000, z: -36.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a9872381-9f1f-47ba-7b14-e4fb4c5d1695
+- !<SceneObject/057da1c8-c56a-42ec-7a56-c1b9fb44e5c6>
+  PrefabRemaps:
+    []
+  Name: Grass_7
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -4.428073, z: -0.816946}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 12cb506e-7feb-4ec4-75a5-3949126b57d6
+- !<SceneObject/0c84d9fe-1eb5-47ba-4209-354209f8179f>
+  PrefabRemaps:
+    []
+  Name: Face occluder
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 7.330000, z: 8.740000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.830000, y: 0.830000, z: 0.830000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2775113b-437e-462f-6d57-e6a32df25169
+- !<SceneObject/0cb9af6f-e900-4efb-7d2d-7e7de9a514b1>
+  PrefabRemaps:
+    []
+  Name: GrassHolder4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -598.353638, y: -1101.756104, z: 799.632446}
+    Rotation: {x: -7.687217, y: -17.897207, z: 23.712248}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e5ce4021-d12d-4a3e-514d-7ed4a513d1c0
+  Components:
+    []
+- !<SceneObject/0fd093f2-15c5-46f3-5b66-72efb53c8c2f>
+  PrefabRemaps:
+    []
+  Name: FlowerandPot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 84.413948, y: -515.384094, z: 462.453125}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 36dc1e2b-bd0e-449a-4e70-cd923f21fe0b
+    - !<own> a2d451cc-dfb2-4e20-7f8e-56a8bd7ef33a
+    - !<own> ef001ac0-48d7-4f0e-72cf-206fc85094bf
+    - !<own> b3357476-65ab-4c36-5931-747e61a7d5c7
+  Components:
+    []
+- !<SceneObject/107ad3e5-0a0d-4cd6-4572-73825507a718>
+  PrefabRemaps:
+    []
+  Name: Face occluder
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 7.330000, z: 8.739998}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.830000, y: 0.830000, z: 0.830000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6064ff0a-e03f-43a5-7991-889f02a72718
+- !<RenderMeshVisual/12cb506e-7feb-4ec4-75a5-3949126b57d6>
+  PrefabRemaps:
+    []
+  Name: component_99
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> 04f5f899-8971-42f7-97bb-ff662f6a7f58
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/13382994-aded-409d-badc-bf5df728710a>
+  Prototype: !<ObjectOwner/b720af6f-79b5-40e0-a195-cef14ec8558c>
+    PackagePath: ""
+    objects:
+      - !<own> 588c9b12-1c71-4418-7514-232bbf1d32c1
+- !<SceneObject/15888cf4-9762-44e4-6282-9758ec74b04e>
+  PrefabRemaps:
+    []
+  Name: GrassHolder5
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -388.483551, y: -1074.366943, z: 919.324646}
+    Rotation: {x: -4.221864, y: -10.641599, z: 21.788872}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2f31c3ea-e67d-4f9a-4c9a-72c9adb4b414
+  Components:
+    []
+- !<SceneObject/19920c21-f996-4682-74ee-310b8b5f845d>
+  PrefabRemaps:
+    []
+  Name: GrassHolder3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -804.298767, y: -1070.042114, z: 595.309265}
+    Rotation: {x: -0.940217, y: -24.676216, z: 2.251116}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 64006292-874b-4101-598f-202277c2a89a
+  Components:
+    []
+- !<RenderMeshVisual/1d5bd86d-94a4-4ce7-7467-0a160d9bf8a9>
+  PrefabRemaps:
+    []
+  Name: component_89
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> 6c43207e-4704-437c-b798-0fd89e5d1add
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/1f0c0639-1113-4c2a-5c8d-097ec6d4ecba>
+  PrefabRemaps:
+    []
+  Name: Cloner
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.973271, y: -12.332493, z: 217.928223}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 481ea805-2a33-4050-4854-f665f3ce781a
+    - !<own> 00d154a6-de81-49f7-4391-72a665e6a111
+    - !<own> 58262843-dfcf-4743-5e81-8db81453eefc
+    - !<own> 03e0599a-dcfe-4227-7a42-379f12043dda
+    - !<own> c2e81392-2ed8-4162-4303-7019d85a2660
+  Components:
+    []
+- !<RenderMeshVisual/207221b9-b4b2-4bd8-7f9e-49af450f998c>
+  PrefabRemaps:
+    []
+  Name: component_123
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> 88cd0c27-f4d7-40a9-a3be-352c3d9a6634
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/22c8bb3d-a498-4a90-5511-4e7e1a2d4234>
+  PrefabRemaps:
+    []
+  Name: component_124
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> cd821e83-5ffb-4d1f-8b7d-ad102f885093
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/2433403c-95fb-4192-6807-8b76d8ef8385>
+  PrefabRemaps:
+    []
+  Name: "FaceObjectContainer [EDIT_ME]"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 22.691662, z: 0.423240}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.007140, y: 0.007140, z: 0.007140}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 45bfd452-d071-4a5c-75d8-e42369648718
+  Components:
+    []
+- !<RenderMeshVisual/2775113b-437e-462f-6d57-e6a32df25169>
+  PrefabRemaps:
+    []
+  Name: Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 46671f30-089a-4459-be6f-69ac422e5755
+  Mesh: !<reference> 34f769b0-4eb0-4966-bd30-6ecffc9f5545
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/28daefb7-b2e6-45f2-5c25-a7bc0b50a939>
+  PrefabRemaps:
+    []
+  Name: Pot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -84.413948, y: -536.193115, z: -462.453125}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 67e7fb06-b41a-4b28-50c7-e0017a700343
+- !<SceneObject/2a9d1e60-b455-4764-7df6-004c61094e0f>
+  PrefabRemaps:
+    []
+  Name: FlowerPaddle_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 36.032993, y: -25.480505, z: -69.259575}
+    Rotation: {x: -180.000000, y: -0.000000, z: 36.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 42445b56-ee5d-4aaa-764f-454e22cd76bc
+- !<SceneObject/2c09cd92-2069-413f-72e6-bbef860a67b1>
+  PrefabRemaps:
+    []
+  Name: BAckFlowerMain
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 55.065224}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 704fb106-b665-45e2-7242-b4a82a0afd58
+- !<SceneObject/2f06cf64-b098-41a8-4afc-808e45b0d863>
+  PrefabRemaps:
+    []
+  Name: FlowerPaddle_4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -44.128368, y: -0.565501, z: -69.259575}
+    Rotation: {x: 180.000000, y: 0.000000, z: -108.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3fe488ec-9351-4d0f-4147-a4cee29e82fb
+- !<SceneObject/2f31c3ea-e67d-4f9a-4c9a-72c9adb4b414>
+  PrefabRemaps:
+    []
+  Name: Grass_4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: -4.351710, z: -0.956356}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 49d8f708-8e35-4b84-6f42-e3f0d1d0109e
+- !<SceneObject/3037e841-ee30-479d-6c51-a9c4be73c6fd>
+  PrefabRemaps:
+    []
+  Name: Leaf
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 68.813194, y: 601.359375, z: -173.821136}
+    Rotation: {x: 173.200546, y: 12.564082, z: 116.628731}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> dee942c5-6e3d-4faa-5eae-ac9397054a34
+- !<SceneObject/36dc1e2b-bd0e-449a-4e70-cd923f21fe0b>
+  PrefabRemaps:
+    []
+  Name: Grass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -84.413948, y: 515.384094, z: -462.453125}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> bb448d61-774d-4371-779e-ceea61a455f7
+    - !<own> 0cb9af6f-e900-4efb-7d2d-7e7de9a514b1
+    - !<own> da494f7f-b9c7-4297-4ff3-fa270d58936c
+    - !<own> 62cd17b9-dd5c-4b44-4129-09751086273c
+    - !<own> c455610a-42f0-42ff-44e1-1f61b91c00a8
+    - !<own> fe2ffa77-1ac7-4ce6-53ab-b99d0be4474a
+    - !<own> 41d113fa-9764-4773-66dc-3916724fdcb2
+    - !<own> 7464e461-c2bf-4b56-61b6-8233a4f3bfbc
+  Components:
+    []
+- !<RenderMeshVisual/3fe488ec-9351-4d0f-4147-a4cee29e82fb>
+  PrefabRemaps:
+    []
+  Name: component_118
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8915b1d2-d3c4-46a4-a2a4-08ac71e7c42f
+  Mesh: !<reference> bd28c19d-c429-49a3-a5dd-f9dae98dfc63
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/41d113fa-9764-4773-66dc-3916724fdcb2>
+  PrefabRemaps:
+    []
+  Name: GrassHolder9
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 536.529480, y: -1074.366943, z: 815.616150}
+    Rotation: {x: 5.588283, y: 13.957502, z: 22.080084}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> aca48ec0-633b-4801-5793-af9500ec22a3
+  Components:
+    []
+- !<RenderMeshVisual/42445b56-ee5d-4aaa-764f-454e22cd76bc>
+  PrefabRemaps:
+    []
+  Name: component_114
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8915b1d2-d3c4-46a4-a2a4-08ac71e7c42f
+  Mesh: !<reference> e856f722-892e-451b-9d81-62b56f3d6700
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/42fd5185-1947-4c32-682b-c6297c09eeee>
+  PrefabRemaps:
+    []
+  Name: "FaceObjectContainer [EDIT_ME]"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 22.691662, z: 0.423240}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 0.007140, y: 0.007140, z: 0.007140}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 019d4fa3-3dba-4a15-7cc7-801403c88634
+  Components:
+    []
+- !<SceneObject/45bfd452-d071-4a5c-75d8-e42369648718>
+  PrefabRemaps:
+    []
+  Name: "Flower01 [REPLACE_ME]"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 634f5e8f-aa03-478b-6bc3-a6881cce4dc0
+  Components:
+    []
+- !<SceneObject/481ea805-2a33-4050-4854-f665f3ce781a>
+  PrefabRemaps:
+    []
+  Name: FlowerPaddle_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -14.174239, y: 41.793823, z: -69.259575}
+    Rotation: {x: 180.000000, y: 0.000000, z: -180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9ea66d9f-be19-4a86-73d6-0949b529ea54
+- !<RenderMeshVisual/49d8f708-8e35-4b84-6f42-e3f0d1d0109e>
+  PrefabRemaps:
+    []
+  Name: component_93
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> dd49a746-3535-4c46-8d75-778a35c573e9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/4b32b51d-288c-4fc8-627e-8d28ad4e3771>
+  PrefabRemaps:
+    []
+  Name: Grass_9
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -5.297140, z: -1.181654}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8cf6d317-73eb-41f1-7d06-9664d728ac7c
+- !<Head/574faed5-6e6b-43c7-6505-6d4917228879>
+  PrefabRemaps:
+    []
+  Name: Head
+  Enabled: true
+  AttachmentPointType: HeadCenter
+  FaceIndex: 0
+  AttachedBarycentricVertex:
+    indices:
+      - 0
+      - 0
+      - 0
+    weights:
+      - 0.000000
+      - 0.000000
+      - 0.000000
+  TrackingScope: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/58262843-dfcf-4743-5e81-8db81453eefc>
+  PrefabRemaps:
+    []
+  Name: FlowerPaddle_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 36.032993, y: -25.480505, z: -69.259575}
+    Rotation: {x: -180.000000, y: -0.000000, z: 36.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a7e7cbd4-1823-472d-4464-bdee524c64ff
+- !<SceneObject/588c9b12-1c71-4418-7514-232bbf1d32c1>
+  PrefabRemaps:
+    []
+  Name: Head 3D Objects__PUT_UNDER_MAIN_CAM
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9c784f24-6447-4e3b-6f8e-cbada3e6e29b
+    - !<own> 894eeb7b-5ded-4825-65d9-063a763fe574
+  Components:
+    []
+- !<RenderMeshVisual/5bcb6896-9088-41c7-48b2-c8a510815fb4>
+  PrefabRemaps:
+    []
+  Name: component_106
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> 97f83bea-4712-417d-8ce2-6f8011fb8519
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/5cc7bb50-14bd-4902-455a-709232648d34>
+  PrefabRemaps:
+    []
+  Name: GrassHolder8
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 316.872772, y: -1074.366943, z: 946.417175}
+    Rotation: {x: 3.716887, y: 8.894917, z: 22.789192}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 057da1c8-c56a-42ec-7a56-c1b9fb44e5c6
+  Components:
+    []
+- !<RenderMeshVisual/6064ff0a-e03f-43a5-7991-889f02a72718>
+  PrefabRemaps:
+    []
+  Name: Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 46671f30-089a-4459-be6f-69ac422e5755
+  Mesh: !<reference> 34f769b0-4eb0-4966-bd30-6ecffc9f5545
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/62cd17b9-dd5c-4b44-4129-09751086273c>
+  PrefabRemaps:
+    []
+  Name: GrassHolder6
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -154.747543, y: -1074.366943, z: 986.498779}
+    Rotation: {x: -1.415307, y: -3.412466, z: 22.542164}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e38394fc-bdc6-44ad-6c34-2e9043a79c79
+  Components:
+    []
+- !<SceneObject/634f5e8f-aa03-478b-6bc3-a6881cce4dc0>
+  PrefabRemaps:
+    []
+  Name: FlowerandPot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 84.413948, y: -515.384094, z: 462.453125}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 81dce941-d9af-4536-531d-79fccc6581b0
+    - !<own> 28daefb7-b2e6-45f2-5c25-a7bc0b50a939
+    - !<own> 7e1eda1b-1fbf-4424-4c6b-a856f5d27485
+    - !<own> e53e2b2e-cf22-4c20-4a3f-58157e28edc9
+  Components:
+    []
+- !<SceneObject/64006292-874b-4101-598f-202277c2a89a>
+  PrefabRemaps:
+    []
+  Name: Grass_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: -4.443905, z: -0.847165}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bbb2f70e-37d4-4bc6-5021-a7cb8b216665
+- !<RenderMeshVisual/654c2fb2-6d89-4319-497f-450070698f45>
+  PrefabRemaps:
+    []
+  Name: component_123
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> 88cd0c27-f4d7-40a9-a3be-352c3d9a6634
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6720f56c-e0d3-4190-6a2d-c5054e7bf6b8>
+  PrefabRemaps:
+    []
+  Name: component_116
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8915b1d2-d3c4-46a4-a2a4-08ac71e7c42f
+  Mesh: !<reference> dcc2775a-ce71-42d1-9c73-6fa7bed43761
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/67e7fb06-b41a-4b28-50c7-e0017a700343>
+  PrefabRemaps:
+    []
+  Name: component_104
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f3a11363-27b2-45a3-9472-a31ec35e415a
+  Mesh: !<reference> b8c59a86-e44b-4d96-84c0-a04d20e7833c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6b34b658-9f18-490f-6fb6-1d8482c9de9e>
+  PrefabRemaps:
+    []
+  Name: component_99
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> 04f5f899-8971-42f7-97bb-ff662f6a7f58
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6ccb4539-1f0e-4f8c-7b1c-aa7c1e9a1ccb>
+  PrefabRemaps:
+    []
+  Name: component_108
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b768f555-97b0-4e3e-84ff-c5dde95d4733
+  Mesh: !<reference> 13506bde-e896-4c6e-a80a-1d7e8742d59e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6d70590e-6705-4bf5-71c1-8f959860e79c>
+  PrefabRemaps:
+    []
+  Name: component_108
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 59f01c1b-336d-4c97-8d05-cb2d9320ee82
+  Mesh: !<reference> 13506bde-e896-4c6e-a80a-1d7e8742d59e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6f3f3648-0d1e-4659-60dd-871a76370640>
+  PrefabRemaps:
+    []
+  Name: component_112
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3db5a787-6def-4aa7-b801-10cebcd32872
+  Mesh: !<reference> c7507886-450e-426f-989e-63b677b03b04
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6fef8699-ff1e-425b-5528-10fd5f27a6ff>
+  PrefabRemaps:
+    []
+  Name: component_97
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> 850017cd-74b1-4065-9ad0-bcd7b5a422fa
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/704fb106-b665-45e2-7242-b4a82a0afd58>
+  PrefabRemaps:
+    []
+  Name: component_107
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> d14d5015-b2f7-4311-95f2-2d933a8c017d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/71cada14-95cf-45e8-4140-6f89a3fdd472>
+  PrefabRemaps:
+    []
+  Name: component_112
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8915b1d2-d3c4-46a4-a2a4-08ac71e7c42f
+  Mesh: !<reference> c7507886-450e-426f-989e-63b677b03b04
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/720d76fc-a72f-4491-40a5-58b4e4bf83f4>
+  PrefabRemaps:
+    []
+  Name: component_103
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> bd8ab51b-49bb-4d6c-a7f5-97bd99b20183
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/7227be22-d83a-48b3-59b9-b28df4ec9161>
+  PrefabRemaps:
+    []
+  Name: BackFlower
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -3.486635, y: 6.166246, z: 95.339287}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2c09cd92-2069-413f-72e6-bbef860a67b1
+  Components:
+    - !<own> 5bcb6896-9088-41c7-48b2-c8a510815fb4
+- !<SceneObject/7464e461-c2bf-4b56-61b6-8233a4f3bfbc>
+  PrefabRemaps:
+    []
+  Name: GrassHolder10
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 746.621338, y: -1103.982666, z: 610.523865}
+    Rotation: {x: 9.199458, y: 21.104834, z: 24.217289}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4b32b51d-288c-4fc8-627e-8d28ad4e3771
+  Components:
+    []
+- !<RenderMeshVisual/75823830-a33b-41b6-540a-024b30e5e6c5>
+  PrefabRemaps:
+    []
+  Name: component_95
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> 6eb96715-2fee-4ac8-a28a-a05fcc3fa233
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/75b5d379-3670-4b8a-426c-29bb9724bcde>
+  PrefabRemaps:
+    []
+  Name: Grass_9
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -5.297140, z: -1.181654}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 720d76fc-a72f-4491-40a5-58b4e4bf83f4
+- !<RenderMeshVisual/7796db14-3b91-490f-4d87-9c39c54aaa04>
+  PrefabRemaps:
+    []
+  Name: component_97
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> 850017cd-74b1-4065-9ad0-bcd7b5a422fa
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/78cda1a3-d6f9-4f3e-5887-5643fb9e4f0c>
+  PrefabRemaps:
+    []
+  Name: FlowerPaddle_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 35.368206, y: 26.395504, z: -69.259575}
+    Rotation: {x: -180.000000, y: 0.000000, z: 108.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 71cada14-95cf-45e8-4140-6f89a3fdd472
+- !<SceneObject/79880422-fc27-4fef-47c2-8f1636ee8c59>
+  PrefabRemaps:
+    []
+  Name: Grass_8
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -4.682342, z: -1.231671}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ffd81458-41bc-4708-466a-db8976f045f2
+- !<SceneObject/7bd8507e-c5ca-442d-48e2-49d1f9da2fbf>
+  PrefabRemaps:
+    []
+  Name: Grass_4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: -4.351710, z: -0.956356}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9a4409a3-d10b-4bad-63ec-6b4072e2e49d
+- !<SceneObject/7e0687de-93cc-4f36-4456-bd22cadcbe56>
+  PrefabRemaps:
+    []
+  Name: Grass_6
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -4.099115, z: -1.193116}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6fef8699-ff1e-425b-5528-10fd5f27a6ff
+- !<SceneObject/7e1eda1b-1fbf-4424-4c6b-a856f5d27485>
+  PrefabRemaps:
+    []
+  Name: FlowerHead
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -126.155815, y: 794.262146, z: 560.309692}
+    Rotation: {x: 19.962318, y: 0.145504, z: 0.052840}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7227be22-d83a-48b3-59b9-b28df4ec9161
+    - !<own> d2e0d129-8193-41d1-70aa-cd5d7767638a
+    - !<own> f03aa28f-6d61-455a-4df4-c302e251df87
+  Components:
+    []
+- !<SceneObject/81dce941-d9af-4536-531d-79fccc6581b0>
+  PrefabRemaps:
+    []
+  Name: Grass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -84.413948, y: 515.384094, z: -462.453125}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 19920c21-f996-4682-74ee-310b8b5f845d
+    - !<own> 03c4db3c-2c81-4605-41c8-52dd3790ab02
+    - !<own> 15888cf4-9762-44e4-6282-9758ec74b04e
+    - !<own> afae364b-4dd0-4264-53af-35606701428d
+    - !<own> 9eb0d61d-407d-45f9-7866-54308c98f34d
+    - !<own> 5cc7bb50-14bd-4902-455a-709232648d34
+    - !<own> d333d961-c4cc-4284-43ff-8a4ec6fd275f
+    - !<own> f51a456c-695f-43b4-56f2-1c4da51b88ee
+  Components:
+    []
+- !<Head/879026c1-ae78-43cb-4960-b1773e3934e4>
+  PrefabRemaps:
+    []
+  Name: Head
+  Enabled: true
+  AttachmentPointType: HeadCenter
+  FaceIndex: 1
+  AttachedBarycentricVertex:
+    indices:
+      - 0
+      - 0
+      - 0
+    weights:
+      - 0.000000
+      - 0.000000
+      - 0.000000
+  TrackingScope: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/894eeb7b-5ded-4825-65d9-063a763fe574>
+  PrefabRemaps:
+    []
+  Name: Second Head
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 107ad3e5-0a0d-4cd6-4572-73825507a718
+    - !<own> 42fd5185-1947-4c32-682b-c6297c09eeee
+  Components:
+    - !<own> 879026c1-ae78-43cb-4960-b1773e3934e4
+- !<RenderMeshVisual/8cf6d317-73eb-41f1-7d06-9664d728ac7c>
+  PrefabRemaps:
+    []
+  Name: component_103
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> bd8ab51b-49bb-4d6c-a7f5-97bd99b20183
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8ed076dc-16e2-4680-7ec0-0db2071f8214>
+  PrefabRemaps:
+    []
+  Name: Face
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -3.486635, y: 6.166246, z: 217.928223}
+    Rotation: {x: 90.000000, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6ccb4539-1f0e-4f8c-7b1c-aa7c1e9a1ccb
+- !<RenderMeshVisual/8f5ff1b8-1d85-413a-5876-f9723d2f8058>
+  PrefabRemaps:
+    []
+  Name: component_118
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3db5a787-6def-4aa7-b801-10cebcd32872
+  Mesh: !<reference> bd28c19d-c429-49a3-a5dd-f9dae98dfc63
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9338bf98-028c-4bb0-5d8a-ffa76d838477>
+  PrefabRemaps:
+    []
+  Name: Grass_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -5.097347, z: -1.205621}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c25e8b9e-d172-42c4-744f-3f7b7fe01d09
+- !<SceneObject/939e11fa-3640-4b4f-5caf-8760e1f199cd>
+  PrefabRemaps:
+    []
+  Name: Sweep
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 485.608368, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c2ba8953-ca5a-4418-7589-acbb6d5b8ea5
+    - !<own> 975806df-2783-44f4-40c2-e20f046191dd
+  Components:
+    - !<own> 654c2fb2-6d89-4319-497f-450070698f45
+- !<SceneObject/975806df-2783-44f4-40c2-e20f046191dd>
+  PrefabRemaps:
+    []
+  Name: Cap_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -494.397156, y: 127.176643, z: 101.747765}
+    Rotation: {x: -164.526215, y: 57.807396, z: -88.825584}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 01fe3af5-7d1a-4623-6422-5b4171be2685
+- !<RenderMeshVisual/9a4409a3-d10b-4bad-63ec-6b4072e2e49d>
+  PrefabRemaps:
+    []
+  Name: component_93
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> dd49a746-3535-4c46-8d75-778a35c573e9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9c784f24-6447-4e3b-6f8e-cbada3e6e29b>
+  PrefabRemaps:
+    []
+  Name: First Head
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0c84d9fe-1eb5-47ba-4209-354209f8179f
+    - !<own> 2433403c-95fb-4192-6807-8b76d8ef8385
+  Components:
+    - !<own> 574faed5-6e6b-43c7-6505-6d4917228879
+- !<SceneObject/9c8565d3-4213-4ebe-53c6-fea5749a0ce7>
+  PrefabRemaps:
+    []
+  Name: Sweep
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 485.608368, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b0a2f97d-f2c5-4eaf-45e2-a1ea526a6f1e
+    - !<own> f11e5422-4328-46c1-79d3-5ae07d7f3f91
+  Components:
+    - !<own> 207221b9-b4b2-4bd8-7f9e-49af450f998c
+- !<RenderMeshVisual/9ea66d9f-be19-4a86-73d6-0949b529ea54>
+  PrefabRemaps:
+    []
+  Name: component_110
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3db5a787-6def-4aa7-b801-10cebcd32872
+  Mesh: !<reference> 361a2643-0863-4381-ab50-a64b210a0437
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9eb0d61d-407d-45f9-7866-54308c98f34d>
+  PrefabRemaps:
+    []
+  Name: GrassHolder7
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 71.933434, y: -1074.366943, z: 995.096497}
+    Rotation: {x: 0.504426, y: 1.287208, z: 21.401167}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> dd66f2b6-72ca-47b4-7a47-28830ad2f24f
+  Components:
+    []
+- !<RenderMeshVisual/a264bebf-ef39-4461-60f0-6fb1356271a5>
+  PrefabRemaps:
+    []
+  Name: component_91
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> bc40edd3-ea77-4307-8976-8c2b6e38515a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a2d451cc-dfb2-4e20-7f8e-56a8bd7ef33a>
+  PrefabRemaps:
+    []
+  Name: Pot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -84.413948, y: -536.193115, z: -462.453125}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e97b2d47-b571-4257-5a1b-c97cf66c83db
+- !<RenderMeshVisual/a7e7cbd4-1823-472d-4464-bdee524c64ff>
+  PrefabRemaps:
+    []
+  Name: component_114
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3db5a787-6def-4aa7-b801-10cebcd32872
+  Mesh: !<reference> e856f722-892e-451b-9d81-62b56f3d6700
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/a9872381-9f1f-47ba-7b14-e4fb4c5d1695>
+  PrefabRemaps:
+    []
+  Name: component_116
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3db5a787-6def-4aa7-b801-10cebcd32872
+  Mesh: !<reference> dcc2775a-ce71-42d1-9c73-6fa7bed43761
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/aca48ec0-633b-4801-5793-af9500ec22a3>
+  PrefabRemaps:
+    []
+  Name: Grass_8
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -4.682342, z: -1.231671}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e44a5fd6-a625-4cb9-5ac5-7f26031be7a4
+- !<SceneObject/afae364b-4dd0-4264-53af-35606701428d>
+  PrefabRemaps:
+    []
+  Name: GrassHolder6
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -154.747543, y: -1074.366943, z: 986.498779}
+    Rotation: {x: -1.415307, y: -3.412466, z: 22.542164}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> be2f93d2-e656-4182-577e-7182eb2af18a
+  Components:
+    []
+- !<SceneObject/b0a2f97d-f2c5-4eaf-45e2-a1ea526a6f1e>
+  PrefabRemaps:
+    []
+  Name: Cap_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -519.807861, y: 1423.739258, z: 365.437012}
+    Rotation: {x: 20.101480, y: -11.070289, z: 98.791138}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 01ff77a2-7849-4c70-488f-c50af4f550a4
+- !<RenderMeshVisual/b20af842-8a8d-426c-78e6-41d7fb41398e>
+  PrefabRemaps:
+    []
+  Name: component_106
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> 97f83bea-4712-417d-8ce2-6f8011fb8519
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b3357476-65ab-4c36-5931-747e61a7d5c7>
+  PrefabRemaps:
+    []
+  Name: FlowerBody
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -55.462452, y: -647.923645, z: 353.237122}
+    Rotation: {x: 0.224737, y: -0.000220, z: 0.056184}
+    Scale: {x: 1.000000, y: 0.998314, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b5f4e8ef-21b7-4174-7f54-b53146f02dcd
+    - !<own> 939e11fa-3640-4b4f-5caf-8760e1f199cd
+  Components:
+    []
+- !<RenderMeshVisual/b5ebc7e1-adf8-459c-4d4d-475a5c55e023>
+  PrefabRemaps:
+    []
+  Name: component_107
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> d14d5015-b2f7-4311-95f2-2d933a8c017d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b5f4e8ef-21b7-4174-7f54-b53146f02dcd>
+  PrefabRemaps:
+    []
+  Name: Leaf
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 68.813194, y: 601.359375, z: -173.821136}
+    Rotation: {x: 173.200546, y: 12.564082, z: 116.628731}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d134bd91-b4fa-4da5-514c-1dd3ac3ab708
+- !<SceneObject/bb448d61-774d-4371-779e-ceea61a455f7>
+  PrefabRemaps:
+    []
+  Name: GrassHolder3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -804.298767, y: -1070.042114, z: 595.309265}
+    Rotation: {x: -0.940217, y: -24.676216, z: 2.251116}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e306ee33-1ea2-4403-5414-1a11500bf222
+  Components:
+    []
+- !<RenderMeshVisual/bbb2f70e-37d4-4bc6-5021-a7cb8b216665>
+  PrefabRemaps:
+    []
+  Name: component_89
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> 6c43207e-4704-437c-b798-0fd89e5d1add
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/be2f93d2-e656-4182-577e-7182eb2af18a>
+  PrefabRemaps:
+    []
+  Name: Grass_5
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: -4.279001, z: -0.907602}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> cd00eca6-8d10-425c-759d-64030a52a360
+- !<RenderMeshVisual/c25e8b9e-d172-42c4-744f-3f7b7fe01d09>
+  PrefabRemaps:
+    []
+  Name: component_91
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> bc40edd3-ea77-4307-8976-8c2b6e38515a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c2ba8953-ca5a-4418-7589-acbb6d5b8ea5>
+  PrefabRemaps:
+    []
+  Name: Cap_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -519.807861, y: 1423.739258, z: 365.437012}
+    Rotation: {x: 20.101480, y: -11.070289, z: 98.791138}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 22c8bb3d-a498-4a90-5511-4e7e1a2d4234
+- !<SceneObject/c2e81392-2ed8-4162-4303-7019d85a2660>
+  PrefabRemaps:
+    []
+  Name: FlowerPaddle_4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -44.128368, y: -0.565501, z: -69.259575}
+    Rotation: {x: 180.000000, y: 0.000000, z: -108.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8f5ff1b8-1d85-413a-5876-f9723d2f8058
+- !<SceneObject/c455610a-42f0-42ff-44e1-1f61b91c00a8>
+  PrefabRemaps:
+    []
+  Name: GrassHolder7
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 71.933434, y: -1074.366943, z: 995.096497}
+    Rotation: {x: 0.504426, y: 1.287208, z: 21.401167}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7e0687de-93cc-4f36-4456-bd22cadcbe56
+  Components:
+    []
+- !<SceneObject/c7534fb1-91ea-4da2-4a70-0668bfc6e44d>
+  PrefabRemaps:
+    []
+  Name: FlowerPaddle_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -13.098593, y: -42.143322, z: -69.259575}
+    Rotation: {x: -180.000000, y: 0.000000, z: -36.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6720f56c-e0d3-4190-6a2d-c5054e7bf6b8
+- !<RenderMeshVisual/cd00eca6-8d10-425c-759d-64030a52a360>
+  PrefabRemaps:
+    []
+  Name: component_95
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> 6eb96715-2fee-4ac8-a28a-a05fcc3fa233
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/d134bd91-b4fa-4da5-514c-1dd3ac3ab708>
+  PrefabRemaps:
+    []
+  Name: component_121
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> a8f00773-daa8-478e-a240-40041975f1a1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d2e0d129-8193-41d1-70aa-cd5d7767638a>
+  PrefabRemaps:
+    []
+  Name: Face
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -3.486635, y: 6.166246, z: 217.928223}
+    Rotation: {x: 90.000000, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6d70590e-6705-4bf5-71c1-8f959860e79c
+- !<SceneObject/d333d961-c4cc-4284-43ff-8a4ec6fd275f>
+  PrefabRemaps:
+    []
+  Name: GrassHolder9
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 536.529480, y: -1074.366943, z: 815.616150}
+    Rotation: {x: 5.588283, y: 13.957502, z: 22.080084}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 79880422-fc27-4fef-47c2-8f1636ee8c59
+  Components:
+    []
+- !<RenderMeshVisual/d4b59cf1-3e8c-4047-69b1-8197728ecdd6>
+  PrefabRemaps:
+    []
+  Name: component_126
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> de0585e1-db67-438a-8b57-ddd149862338
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d5c4a6db-61ac-4afa-7554-9d4fbded579e>
+  PrefabRemaps:
+    []
+  Name: BackFlower
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -3.486635, y: 6.166246, z: 95.339287}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ed82f972-f510-4919-749d-f2063420d222
+  Components:
+    - !<own> b20af842-8a8d-426c-78e6-41d7fb41398e
+- !<SceneObject/da494f7f-b9c7-4297-4ff3-fa270d58936c>
+  PrefabRemaps:
+    []
+  Name: GrassHolder5
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -388.483551, y: -1074.366943, z: 919.324646}
+    Rotation: {x: -4.221864, y: -10.641599, z: 21.788872}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7bd8507e-c5ca-442d-48e2-49d1f9da2fbf
+  Components:
+    []
+- !<SceneObject/dd66f2b6-72ca-47b4-7a47-28830ad2f24f>
+  PrefabRemaps:
+    []
+  Name: Grass_6
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -4.099115, z: -1.193116}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7796db14-3b91-490f-4d87-9c39c54aaa04
+- !<RenderMeshVisual/dee942c5-6e3d-4faa-5eae-ac9397054a34>
+  PrefabRemaps:
+    []
+  Name: component_121
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 97502369-d2b8-475a-b886-a75d57411a76
+  Mesh: !<reference> a8f00773-daa8-478e-a240-40041975f1a1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e193dc93-2b17-4949-5ff6-f1344537e629>
+  PrefabRemaps:
+    []
+  Name: Grass_7
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -4.428073, z: -0.816946}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6b34b658-9f18-490f-6fb6-1d8482c9de9e
+- !<SceneObject/e306ee33-1ea2-4403-5414-1a11500bf222>
+  PrefabRemaps:
+    []
+  Name: Grass_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: -4.443905, z: -0.847165}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1d5bd86d-94a4-4ce7-7467-0a160d9bf8a9
+- !<SceneObject/e38394fc-bdc6-44ad-6c34-2e9043a79c79>
+  PrefabRemaps:
+    []
+  Name: Grass_5
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.000000, y: -4.279001, z: -0.907602}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 75823830-a33b-41b6-540a-024b30e5e6c5
+- !<RenderMeshVisual/e44a5fd6-a625-4cb9-5ac5-7f26031be7a4>
+  PrefabRemaps:
+    []
+  Name: component_101
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> fca1ee66-3bef-4921-9f9d-6718745a625f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e51e8483-8781-4b0e-4711-e288518dc4b9>
+  PrefabRemaps:
+    []
+  Name: FlowerPaddle_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -14.174239, y: 41.793823, z: -69.259575}
+    Rotation: {x: 180.000000, y: 0.000000, z: -180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f4ce45b2-d9b5-4976-6dd5-6022ea19d182
+- !<SceneObject/e53e2b2e-cf22-4c20-4a3f-58157e28edc9>
+  PrefabRemaps:
+    []
+  Name: FlowerBody
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -55.462452, y: -647.923645, z: 353.237122}
+    Rotation: {x: 0.224737, y: -0.000220, z: 0.056184}
+    Scale: {x: 1.000000, y: 0.998314, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3037e841-ee30-479d-6c51-a9c4be73c6fd
+    - !<own> 9c8565d3-4213-4ebe-53c6-fea5749a0ce7
+  Components:
+    []
+- !<SceneObject/e5ce4021-d12d-4a3e-514d-7ed4a513d1c0>
+  PrefabRemaps:
+    []
+  Name: Grass_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -5.097347, z: -1.205621}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a264bebf-ef39-4461-60f0-6fb1356271a5
+- !<RenderMeshVisual/e97b2d47-b571-4257-5a1b-c97cf66c83db>
+  PrefabRemaps:
+    []
+  Name: component_104
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f3a11363-27b2-45a3-9472-a31ec35e415a
+  Mesh: !<reference> b8c59a86-e44b-4d96-84c0-a04d20e7833c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/ed82f972-f510-4919-749d-f2063420d222>
+  PrefabRemaps:
+    []
+  Name: BAckFlowerMain
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 55.065224}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b5ebc7e1-adf8-459c-4d4d-475a5c55e023
+- !<SceneObject/ef001ac0-48d7-4f0e-72cf-206fc85094bf>
+  PrefabRemaps:
+    []
+  Name: FlowerHead
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -126.155815, y: 794.262146, z: 560.309692}
+    Rotation: {x: 19.962318, y: 0.145504, z: 0.052840}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d5c4a6db-61ac-4afa-7554-9d4fbded579e
+    - !<own> 8ed076dc-16e2-4680-7ec0-0db2071f8214
+    - !<own> 1f0c0639-1113-4c2a-5c8d-097ec6d4ecba
+  Components:
+    []
+- !<SceneObject/f03aa28f-6d61-455a-4df4-c302e251df87>
+  PrefabRemaps:
+    []
+  Name: Cloner
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.973271, y: -12.332493, z: 217.928223}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e51e8483-8781-4b0e-4711-e288518dc4b9
+    - !<own> 78cda1a3-d6f9-4f3e-5887-5643fb9e4f0c
+    - !<own> 2a9d1e60-b455-4764-7df6-004c61094e0f
+    - !<own> c7534fb1-91ea-4da2-4a70-0668bfc6e44d
+    - !<own> 2f06cf64-b098-41a8-4afc-808e45b0d863
+  Components:
+    []
+- !<SceneObject/f11e5422-4328-46c1-79d3-5ae07d7f3f91>
+  PrefabRemaps:
+    []
+  Name: Cap_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -494.397156, y: 127.176643, z: 101.747765}
+    Rotation: {x: -164.526215, y: 57.807396, z: -88.825584}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d4b59cf1-3e8c-4047-69b1-8197728ecdd6
+- !<RenderMeshVisual/f4ce45b2-d9b5-4976-6dd5-6022ea19d182>
+  PrefabRemaps:
+    []
+  Name: component_110
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8915b1d2-d3c4-46a4-a2a4-08ac71e7c42f
+  Mesh: !<reference> 361a2643-0863-4381-ab50-a64b210a0437
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f51a456c-695f-43b4-56f2-1c4da51b88ee>
+  PrefabRemaps:
+    []
+  Name: GrassHolder10
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 746.621338, y: -1103.982666, z: 610.523865}
+    Rotation: {x: 9.199458, y: 21.104834, z: 24.217289}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 75b5d379-3670-4b8a-426c-29bb9724bcde
+  Components:
+    []
+- !<SceneObject/fe2ffa77-1ac7-4ce6-53ab-b99d0be4474a>
+  PrefabRemaps:
+    []
+  Name: GrassHolder8
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 316.872772, y: -1074.366943, z: 946.417175}
+    Rotation: {x: 3.716887, y: 8.894917, z: 22.789192}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e193dc93-2b17-4949-5ff6-f1344537e629
+  Components:
+    []
+- !<RenderMeshVisual/ffd81458-41bc-4708-466a-db8976f045f2>
+  PrefabRemaps:
+    []
+  Name: component_101
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 19cf1fdc-81e3-4954-8214-2c52da7e0f13
+  Mesh: !<reference> fca1ee66-3bef-4921-9f9d-6718745a625f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

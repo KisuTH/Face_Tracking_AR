@@ -1,0 +1,451 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 445
+    values:
+      - ""
+      - Device Camera Texture.deviceCameraTexture
+      - Echopark.hdr
+      - Echopark.hdr/Diffuse
+      - Echopark.hdr/Specular
+      - Falling Money Effect 2.lspkg
+      - Falling Money Effect 2.lspkg/AnimationLayers
+      - Falling Money Effect 2.lspkg/AnimationLayers/BaseLayer 1.animationMixerLayer
+      - Falling Money Effect 2.lspkg/AnimationLayers/BaseLayer 2.animationMixerLayer
+      - Falling Money Effect 2.lspkg/AnimationLayers/BaseLayer.animationMixerLayer
+      - Falling Money Effect 2.lspkg/Animations
+      - Falling Money Effect 2.lspkg/Animations/Plane002.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane003.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane004.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane005.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane006.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane007.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane008.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane009.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane010.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane011.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane012.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane013.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane014.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane015.animationLayer
+      - Falling Money Effect 2.lspkg/Animations/Plane016.animationLayer
+      - Falling Money Effect 2.lspkg/Materials
+      - Falling Money Effect 2.lspkg/Materials/sq_money_1.mat
+      - Falling Money Effect 2.lspkg/Materials/sq_money_1_blur.mat
+      - Falling Money Effect 2.lspkg/Materials/sq_money_2.mat
+      - Falling Money Effect 2.lspkg/Materials/sq_money_2_blur.mat
+      - Falling Money Effect 2.lspkg/Materials/sq_money_3.mat
+      - Falling Money Effect 2.lspkg/Meshes
+      - Falling Money Effect 2.lspkg/Meshes/Plane015.mesh
+      - Falling Money Effect 2.lspkg/Meshes/Plane017.mesh
+      - Falling Money Effect 2.lspkg/Shaders
+      - Falling Money Effect 2.lspkg/Shaders/sq_money_1.ss_graph
+      - Falling Money Effect 2.lspkg/Textures
+      - Falling Money Effect 2.lspkg/Textures/sq_money_1
+      - Falling Money Effect 2.lspkg/Textures/sq_money_1/sq_money_1.t3d
+      - Falling Money Effect 2.lspkg/Textures/sq_money_1/sq_money_1.t3d/atlas_0.png
+      - Falling Money Effect 2.lspkg/Textures/sq_money_1/sq_money_1.t3d/sq_money_1
+      - Falling Money Effect 2.lspkg/Textures/sq_money_1_blur
+      - Falling Money Effect 2.lspkg/Textures/sq_money_1_blur/sq_money_1_blur.t3d
+      - Falling Money Effect 2.lspkg/Textures/sq_money_1_blur/sq_money_1_blur.t3d/3_normal_money_loop_0_0.png
+      - Falling Money Effect 2.lspkg/Textures/sq_money_1_blur/sq_money_1_blur.t3d/sq_money_1_blur
+      - Falling Money Effect 2.lspkg/Textures/sq_money_2
+      - Falling Money Effect 2.lspkg/Textures/sq_money_2/sq_money_2.t3d
+      - Falling Money Effect 2.lspkg/Textures/sq_money_2/sq_money_2.t3d/atlas_0.png
+      - Falling Money Effect 2.lspkg/Textures/sq_money_2/sq_money_2.t3d/sq_money_2
+      - Falling Money Effect 2.lspkg/Textures/sq_money_2_blur
+      - Falling Money Effect 2.lspkg/Textures/sq_money_2_blur/sq_money_2_blur.t3d
+      - Falling Money Effect 2.lspkg/Textures/sq_money_2_blur/sq_money_2_blur.t3d/2_normal_money_loop_0_0.png
+      - Falling Money Effect 2.lspkg/Textures/sq_money_2_blur/sq_money_2_blur.t3d/sq_money_2_blur
+      - Falling Money Effect 2.lspkg/Textures/sq_money_3
+      - Falling Money Effect 2.lspkg/Textures/sq_money_3/sq_money_3.t3d
+      - Falling Money Effect 2.lspkg/Textures/sq_money_3/sq_money_3.t3d/atlas_0.png
+      - Falling Money Effect 2.lspkg/Textures/sq_money_3/sq_money_3.t3d/sq_money_3
+      - Falling Money Effect 2.lspkg/VFX-Money__PUT_IN_ORTHO_CAM.prefab
+      - Falling Money Effect 2.lspkg/package.native
+      - Falling Money Effect.lspkg
+      - Falling Money Effect.lspkg/AnimationLayers
+      - Falling Money Effect.lspkg/AnimationLayers/BaseLayer 1.animationMixerLayer
+      - Falling Money Effect.lspkg/AnimationLayers/BaseLayer 2.animationMixerLayer
+      - Falling Money Effect.lspkg/AnimationLayers/BaseLayer.animationMixerLayer
+      - Falling Money Effect.lspkg/Animations
+      - Falling Money Effect.lspkg/Animations/Plane002.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane003.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane004.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane005.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane006.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane007.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane008.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane009.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane010.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane011.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane012.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane013.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane014.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane015.animationLayer
+      - Falling Money Effect.lspkg/Animations/Plane016.animationLayer
+      - Falling Money Effect.lspkg/Materials
+      - Falling Money Effect.lspkg/Materials/sq_money_1.mat
+      - Falling Money Effect.lspkg/Materials/sq_money_1_blur.mat
+      - Falling Money Effect.lspkg/Materials/sq_money_2.mat
+      - Falling Money Effect.lspkg/Materials/sq_money_2_blur.mat
+      - Falling Money Effect.lspkg/Materials/sq_money_3.mat
+      - Falling Money Effect.lspkg/Meshes
+      - Falling Money Effect.lspkg/Meshes/Plane015.mesh
+      - Falling Money Effect.lspkg/Meshes/Plane017.mesh
+      - Falling Money Effect.lspkg/Shaders
+      - Falling Money Effect.lspkg/Shaders/sq_money_1.ss_graph
+      - Falling Money Effect.lspkg/Textures
+      - Falling Money Effect.lspkg/Textures/sq_money_1
+      - Falling Money Effect.lspkg/Textures/sq_money_1/sq_money_1.t3d
+      - Falling Money Effect.lspkg/Textures/sq_money_1/sq_money_1.t3d/atlas_0.png
+      - Falling Money Effect.lspkg/Textures/sq_money_1/sq_money_1.t3d/sq_money_1
+      - Falling Money Effect.lspkg/Textures/sq_money_1_blur
+      - Falling Money Effect.lspkg/Textures/sq_money_1_blur/sq_money_1_blur.t3d
+      - Falling Money Effect.lspkg/Textures/sq_money_1_blur/sq_money_1_blur.t3d/3_normal_money_loop_0_0.png
+      - Falling Money Effect.lspkg/Textures/sq_money_1_blur/sq_money_1_blur.t3d/sq_money_1_blur
+      - Falling Money Effect.lspkg/Textures/sq_money_2
+      - Falling Money Effect.lspkg/Textures/sq_money_2/sq_money_2.t3d
+      - Falling Money Effect.lspkg/Textures/sq_money_2/sq_money_2.t3d/atlas_0.png
+      - Falling Money Effect.lspkg/Textures/sq_money_2/sq_money_2.t3d/sq_money_2
+      - Falling Money Effect.lspkg/Textures/sq_money_2_blur
+      - Falling Money Effect.lspkg/Textures/sq_money_2_blur/sq_money_2_blur.t3d
+      - Falling Money Effect.lspkg/Textures/sq_money_2_blur/sq_money_2_blur.t3d/2_normal_money_loop_0_0.png
+      - Falling Money Effect.lspkg/Textures/sq_money_2_blur/sq_money_2_blur.t3d/sq_money_2_blur
+      - Falling Money Effect.lspkg/Textures/sq_money_3
+      - Falling Money Effect.lspkg/Textures/sq_money_3/sq_money_3.t3d
+      - Falling Money Effect.lspkg/Textures/sq_money_3/sq_money_3.t3d/atlas_0.png
+      - Falling Money Effect.lspkg/Textures/sq_money_3/sq_money_3.t3d/sq_money_3
+      - Falling Money Effect.lspkg/VFX-Money__PUT_IN_ORTHO_CAM.prefab
+      - Falling Money Effect.lspkg/package.native
+      - Falling3DObjects.lsc
+      - Genshin Logo No Background.png
+      - Genshin Theme Sound.mp3
+      - Head 2.mesh
+      - Head 3D Objects 2.lspkg
+      - Head 3D Objects 2.lspkg/Head 3D Objects__PUT_UNDER_MAIN_CAM.prefab
+      - Head 3D Objects 2.lspkg/Materials
+      - Head 3D Objects 2.lspkg/Materials/FlowerBody.mat
+      - Head 3D Objects 2.lspkg/Materials/FlowerFace01.mat
+      - Head 3D Objects 2.lspkg/Materials/FlowerFace02.mat
+      - Head 3D Objects 2.lspkg/Materials/FlowerPaddle01.mat
+      - Head 3D Objects 2.lspkg/Materials/FlowerPaddle02.mat
+      - Head 3D Objects 2.lspkg/Materials/Graph Occluder.mat
+      - Head 3D Objects 2.lspkg/Materials/Grass.mat
+      - Head 3D Objects 2.lspkg/Materials/Pot.mat
+      - Head 3D Objects 2.lspkg/Meshes
+      - Head 3D Objects 2.lspkg/Meshes/BAckFlowerMain.mesh
+      - Head 3D Objects 2.lspkg/Meshes/BackFlower.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Cap_1.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Cap_2.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Face.mesh
+      - Head 3D Objects 2.lspkg/Meshes/FlowerPaddle_0.mesh
+      - Head 3D Objects 2.lspkg/Meshes/FlowerPaddle_1.mesh
+      - Head 3D Objects 2.lspkg/Meshes/FlowerPaddle_2.mesh
+      - Head 3D Objects 2.lspkg/Meshes/FlowerPaddle_3.mesh
+      - Head 3D Objects 2.lspkg/Meshes/FlowerPaddle_4.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Grass_2.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Grass_3.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Grass_4.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Grass_5.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Grass_6.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Grass_7.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Grass_8.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Grass_9.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Leaf.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Occluder Mesh.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Pot.mesh
+      - Head 3D Objects 2.lspkg/Meshes/Sweep.mesh
+      - Head 3D Objects 2.lspkg/Shaders
+      - Head 3D Objects 2.lspkg/Shaders/FlowerBody.ss_graph
+      - Head 3D Objects 2.lspkg/Shaders/FlowerPaddle01.ss_graph
+      - Head 3D Objects 2.lspkg/Shaders/Graph Occluder.ss_graph
+      - Head 3D Objects 2.lspkg/Shaders/Grass.ss_graph
+      - Head 3D Objects 2.lspkg/Textures
+      - Head 3D Objects 2.lspkg/Textures/Base.png
+      - Head 3D Objects 2.lspkg/Textures/Flower06_Mat_2.png
+      - Head 3D Objects 2.lspkg/Textures/FlowerFace.png
+      - Head 3D Objects 2.lspkg/Textures/FlowerFace2.png
+      - Head 3D Objects 2.lspkg/Textures/Grass_DefaultMaterial_base.png
+      - Head 3D Objects 2.lspkg/Textures/Grass_DefaultMaterial_materialParams.png
+      - Head 3D Objects 2.lspkg/Textures/MaterialParams.png
+      - Head 3D Objects 2.lspkg/Textures/Normal 2.png
+      - Head 3D Objects 2.lspkg/Textures/Normal.png
+      - Head 3D Objects 2.lspkg/Textures/Pot_base.png
+      - Head 3D Objects 2.lspkg/package.native
+      - Head 3D Objects.lspkg
+      - Head 3D Objects.lspkg/Head 3D Objects__PUT_UNDER_MAIN_CAM.prefab
+      - Head 3D Objects.lspkg/Materials
+      - Head 3D Objects.lspkg/Materials/FlowerBody.mat
+      - Head 3D Objects.lspkg/Materials/FlowerFace01.mat
+      - Head 3D Objects.lspkg/Materials/FlowerFace02.mat
+      - Head 3D Objects.lspkg/Materials/FlowerPaddle01.mat
+      - Head 3D Objects.lspkg/Materials/FlowerPaddle02.mat
+      - Head 3D Objects.lspkg/Materials/Graph Occluder.mat
+      - Head 3D Objects.lspkg/Materials/Grass.mat
+      - Head 3D Objects.lspkg/Materials/Pot.mat
+      - Head 3D Objects.lspkg/Meshes
+      - Head 3D Objects.lspkg/Meshes/BAckFlowerMain.mesh
+      - Head 3D Objects.lspkg/Meshes/BackFlower.mesh
+      - Head 3D Objects.lspkg/Meshes/Cap_1.mesh
+      - Head 3D Objects.lspkg/Meshes/Cap_2.mesh
+      - Head 3D Objects.lspkg/Meshes/Face.mesh
+      - Head 3D Objects.lspkg/Meshes/FlowerPaddle_0.mesh
+      - Head 3D Objects.lspkg/Meshes/FlowerPaddle_1.mesh
+      - Head 3D Objects.lspkg/Meshes/FlowerPaddle_2.mesh
+      - Head 3D Objects.lspkg/Meshes/FlowerPaddle_3.mesh
+      - Head 3D Objects.lspkg/Meshes/FlowerPaddle_4.mesh
+      - Head 3D Objects.lspkg/Meshes/Grass_2.mesh
+      - Head 3D Objects.lspkg/Meshes/Grass_3.mesh
+      - Head 3D Objects.lspkg/Meshes/Grass_4.mesh
+      - Head 3D Objects.lspkg/Meshes/Grass_5.mesh
+      - Head 3D Objects.lspkg/Meshes/Grass_6.mesh
+      - Head 3D Objects.lspkg/Meshes/Grass_7.mesh
+      - Head 3D Objects.lspkg/Meshes/Grass_8.mesh
+      - Head 3D Objects.lspkg/Meshes/Grass_9.mesh
+      - Head 3D Objects.lspkg/Meshes/Leaf.mesh
+      - Head 3D Objects.lspkg/Meshes/Occluder Mesh.mesh
+      - Head 3D Objects.lspkg/Meshes/Pot.mesh
+      - Head 3D Objects.lspkg/Meshes/Sweep.mesh
+      - Head 3D Objects.lspkg/Shaders
+      - Head 3D Objects.lspkg/Shaders/FlowerBody.ss_graph
+      - Head 3D Objects.lspkg/Shaders/FlowerPaddle01.ss_graph
+      - Head 3D Objects.lspkg/Shaders/Graph Occluder.ss_graph
+      - Head 3D Objects.lspkg/Shaders/Grass.ss_graph
+      - Head 3D Objects.lspkg/Textures
+      - Head 3D Objects.lspkg/Textures/Base.png
+      - Head 3D Objects.lspkg/Textures/Flower06_Mat_2.png
+      - Head 3D Objects.lspkg/Textures/FlowerFace.png
+      - Head 3D Objects.lspkg/Textures/FlowerFace2.png
+      - Head 3D Objects.lspkg/Textures/Grass_DefaultMaterial_base.png
+      - Head 3D Objects.lspkg/Textures/Grass_DefaultMaterial_materialParams.png
+      - Head 3D Objects.lspkg/Textures/MaterialParams.png
+      - Head 3D Objects.lspkg/Textures/Normal 2.png
+      - Head 3D Objects.lspkg/Textures/Normal.png
+      - Head 3D Objects.lspkg/Textures/Pot_base.png
+      - Head 3D Objects.lspkg/package.native
+      - Head.mesh
+      - Hip Hop Dance With Skin.fbx/.hidden
+      - Hip Hop Dance With Skin.fbx/.hidden/Ch36_Body
+      - Hip Hop Dance With Skin.fbx/.hidden/white
+      - Hip Hop Dance With Skin.fbx/Animations
+      - Hip Hop Dance With Skin.fbx/Animations/Take 001
+      - Hip Hop Dance With Skin.fbx/Animations/mixamo.com
+      - Hip Hop Dance With Skin.fbx/Hip Hop Dance With Skin
+      - Hip Hop Dance With Skin.fbx/Materials
+      - Hip Hop Dance With Skin.fbx/Materials/Ch36_Body
+      - Hip Hop Dance With Skin.fbx/Meshes
+      - Hip Hop Dance With Skin.fbx/Meshes/Ch36
+      - Hip Hop Dance With Skin.fbx/Textures
+      - Hip Hop Dance With Skin.fbx/Textures/Ch36_1001_Diffuse
+      - Hip Hop Dance With Skin.fbx/Textures/Ch36_1001_Normal
+      - Hip Hop Dancing.fbx
+      - Hip Hop Dancing.fbx/Animations
+      - Hip Hop Dancing.fbx/Animations/Layer0
+      - Hip Hop Dancing.fbx/Hip Hop Dancing
+      - ImageMaterial 2.mat
+      - ImageMaterial 3.mat
+      - ImageMaterial 4.mat
+      - ImageMaterial 5.mat
+      - ImageMaterial 6.mat
+      - ImageMaterial.mat
+      - Money Pack.lspkg
+      - Money Pack.lspkg/BitmojiMoney__PLACE_IN_SCENE.prefab
+      - Money Pack.lspkg/Materials
+      - Money Pack.lspkg/Materials/banknotes.mat
+      - Money Pack.lspkg/Materials/coin.mat
+      - Money Pack.lspkg/Materials/credit_card.mat
+      - Money Pack.lspkg/Meshes
+      - Money Pack.lspkg/Meshes/C_coin_GEO.mesh
+      - Money Pack.lspkg/Meshes/C_creditcard_GEO.mesh
+      - Money Pack.lspkg/Meshes/C_stack_A_GEO.mesh
+      - Money Pack.lspkg/Meshes/C_stack_B_GEO.mesh
+      - Money Pack.lspkg/Shaders
+      - Money Pack.lspkg/Shaders/banknotes.ss_graph
+      - Money Pack.lspkg/Textures
+      - Money Pack.lspkg/Textures/banknotes_stack_color.png
+      - Money Pack.lspkg/Textures/coin_color.png
+      - Money Pack.lspkg/Textures/credit_card_color.png
+      - Money Pack.lspkg/package.native
+      - Mora1.glb
+      - Mora1.glb/.hidden
+      - Mora1.glb/.hidden/Mora
+      - Mora1.glb/Materials
+      - Mora1.glb/Materials/Mora
+      - Mora1.glb/Meshes
+      - Mora1.glb/Meshes/Mesh.006
+      - Mora1.glb/Meshes/Mesh.007
+      - Mora1.glb/Meshes/Mesh.008
+      - Mora1.glb/Meshes/Mesh.009
+      - Mora1.glb/Meshes/Mesh.010
+      - Mora1.glb/Mora1
+      - Mora2.glb
+      - Mora2.glb/.hidden
+      - Mora2.glb/.hidden/Primo.001
+      - Mora2.glb/Materials
+      - Mora2.glb/Materials/Primo.001
+      - Mora2.glb/Meshes
+      - Mora2.glb/Meshes/Mesh.023
+      - Mora2.glb/Mora2
+      - Occluder 2.mat
+      - Occluder.mat
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/.hidden
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/.hidden/Avatar_Girl_Sword_PlayerGirl_Mat_Body
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/.hidden/white
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Animations
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Animations/Layer0
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Materials
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Body
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Dress
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Face
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Hair
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes/Body
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes/Body1
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes/Body2
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes/Body_UV1
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes/Body_UV11
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes/Body_UV12
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes/Brow
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes/EyeStar
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes/Face
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Meshes/Face_Eye
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/PC _ Computer - Genshin Impact - Main Protagonists - Lumine
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Textures
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Body_Diffuse
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Face_Diffuse
+      - PC _ Computer - Genshin Impact - Main Protagonists - Lumine.fbx/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Hair_Diffuse
+      - Paimon gif.gif
+      - Render Target.renderTarget
+      - Scene.scene
+      - _Lumine_edited_2.fbx
+      - _Lumine_edited_2.fbx/.hidden
+      - _Lumine_edited_2.fbx/.hidden/_LumineMaterial__81
+      - _Lumine_edited_2.fbx/.hidden/white
+      - _Lumine_edited_2.fbx/Animations
+      - _Lumine_edited_2.fbx/Animations/Armature_mixamo.com
+      - _Lumine_edited_2.fbx/Animations/Armature_mixamo.com.001
+      - _Lumine_edited_2.fbx/Materials
+      - _Lumine_edited_2.fbx/Materials/_LumineMaterial__81
+      - _Lumine_edited_2.fbx/Materials/_LumineMaterial__82
+      - _Lumine_edited_2.fbx/Materials/_LumineMaterial__83
+      - _Lumine_edited_2.fbx/Meshes
+      - _Lumine_edited_2.fbx/Meshes/Lumine
+      - _Lumine_edited_2.fbx/Meshes/Lumine1
+      - _Lumine_edited_2.fbx/Meshes/Lumine2
+      - _Lumine_edited_2.fbx/_Lumine_edited_2
+      - aether_-_traveler_genshin_impact.glb
+      - aether_-_traveler_genshin_impact.glb/.hidden
+      - aether_-_traveler_genshin_impact.glb/.hidden/AetherMaterial__77
+      - aether_-_traveler_genshin_impact.glb/Materials
+      - aether_-_traveler_genshin_impact.glb/Materials/AetherMaterial__77
+      - aether_-_traveler_genshin_impact.glb/Materials/AetherMaterial__79
+      - aether_-_traveler_genshin_impact.glb/Materials/AetherMaterial__80
+      - aether_-_traveler_genshin_impact.glb/Meshes
+      - aether_-_traveler_genshin_impact.glb/Meshes/Object_0
+      - aether_-_traveler_genshin_impact.glb/Meshes/Object_1
+      - aether_-_traveler_genshin_impact.glb/Meshes/Object_2
+      - aether_-_traveler_genshin_impact.glb/Textures
+      - aether_-_traveler_genshin_impact.glb/Textures/texture
+      - aether_-_traveler_genshin_impact.glb/Textures/texture1
+      - aether_-_traveler_genshin_impact.glb/Textures/texture2
+      - aether_-_traveler_genshin_impact.glb/aether_-_traveler_genshin_impact
+      - genshin_impact_lumine.glb
+      - genshin_impact_lumine.glb/.hidden
+      - genshin_impact_lumine.glb/.hidden/LumineMaterial__81
+      - genshin_impact_lumine.glb/Materials
+      - genshin_impact_lumine.glb/Materials/LumineMaterial__81
+      - genshin_impact_lumine.glb/Materials/LumineMaterial__82
+      - genshin_impact_lumine.glb/Materials/LumineMaterial__83
+      - genshin_impact_lumine.glb/Meshes
+      - genshin_impact_lumine.glb/Meshes/Object_0
+      - genshin_impact_lumine.glb/Meshes/Object_1
+      - genshin_impact_lumine.glb/Meshes/Object_2
+      - genshin_impact_lumine.glb/Textures
+      - genshin_impact_lumine.glb/Textures/texture
+      - genshin_impact_lumine.glb/Textures/texture1
+      - genshin_impact_lumine.glb/Textures/texture2
+      - genshin_impact_lumine.glb/genshin_impact_lumine
+      - image_unlit.ss_graph
+      - occluder.ss_graph
+      - scene.gltf
+      - scene.gltf/.hidden
+      - scene.gltf/.hidden/Material__29
+      - scene.gltf/Materials
+      - scene.gltf/Materials/Material__29
+      - scene.gltf/Materials/Material__30
+      - scene.gltf/Materials/Material__31
+      - scene.gltf/Materials/Material__32
+      - scene.gltf/Meshes
+      - scene.gltf/Meshes/Object_0
+      - scene.gltf/Meshes/Object_1
+      - scene.gltf/Meshes/Object_2
+      - scene.gltf/Meshes/Object_3
+      - scene.gltf/Textures
+      - scene.gltf/Textures/Material__29_baseColor
+      - scene.gltf/Textures/Material__30_baseColor
+      - scene.gltf/Textures/Material__31_baseColor
+      - scene.gltf/Textures/Material__32_baseColor
+      - scene.gltf/scene
+      - textures
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/.hidden
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/.hidden/Avatar_Girl_Sword_PlayerGirl_Mat_Body
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/.hidden/white
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Avatar_Girl_Sword_PlayerGirl
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Materials
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Body
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Dress
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Face
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Hair
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes/Body
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes/Body1
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes/Body2
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes/Body_UV1
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes/Body_UV11
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes/Body_UV12
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes/Brow
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes/EyeStar
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes/Face
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Meshes/Face_Eye
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Textures
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Body_Diffuse
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Face_Diffuse
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl.fbx/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Hair_Diffuse
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl_noMorphs.dae
+      - textures/Lumine/Avatar_Girl_Sword_PlayerGirl_withMorphs.dae
+      - textures/Lumine/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Body.txt
+      - textures/Lumine/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Dress.txt
+      - textures/Lumine/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Face.txt
+      - textures/Lumine/Materials/Avatar_Girl_Sword_PlayerGirl_Mat_Hair.txt
+      - textures/Lumine/Textures
+      - textures/Lumine/Textures/Avatar_Boy_Sword_PlayerBoy_Tex_NyxState_Ramp.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Body_Diffuse_alpha.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Body_Lightmap_alpha.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Body_Lightmap_blue.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Body_Lightmap_green.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Body_Lightmap_red.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Body_Shadow_Ramp.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Face_Diffuse_alpha.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Hair_Lightmap_alpha.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Hair_Lightmap_blue.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Hair_Lightmap_green.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Hair_Lightmap_red.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Hair_Shadow_Ramp.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Mask_green.png
+      - textures/Lumine/Textures/Avatar_Girl_Sword_PlayerGirl_Tex_Mask_red.png
+      - textures/Lumine/Textures/Avatar_Girl_Tex_FaceLightmap_alpha.png
+      - textures/Lumine/Textures/Avatar_Girl_Tex_FaceLightmap_blue.png
+      - textures/Lumine/Textures/Avatar_Girl_Tex_FaceLightmap_green.png
+      - textures/Lumine/Textures/Avatar_Girl_Tex_FaceLightmap_red.png
+      - textures/Lumine/Textures/Avatar_Tex_Face_Shadow_alpha.png
+      - textures/Lumine/Textures/Avatar_Tex_Face_Shadow_blue.png
+      - textures/Lumine/Textures/Avatar_Tex_Face_Shadow_green.png
+      - textures/Lumine/Textures/Avatar_Tex_Face_Shadow_red.png
+      - textures/Lumine/Textures/Avatar_Tex_MetalMap.png
+      - textures/Lumine/Textures/Eff_Avatar_NyxState_blue.png
+      - textures/Lumine/Textures/Eff_Avatar_NyxState_green.png
+      - textures/Lumine/Textures/Eff_Avatar_NyxState_red.png
+  options: 4

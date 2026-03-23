@@ -1,0 +1,317 @@
+- !<AssetImportMetadata/d1401871-dae0-4aad-aadf-9c6aa06fcc67>
+  ImportedAssetIds:
+    .hidden/Mora: !<reference> 6d5176d5-4270-484b-be07-2ac0ab69fb70
+    07bbe384eaa14c25: !<reference> dc061fb0-697c-4256-bacb-0fd6f1ce0472
+    08da4bf95e895843: !<reference> e6135d85-b746-45c7-a5f7-b5eb0671fb7f
+    1ab064934892343f: !<reference> d1e678bd-5c20-4f57-a9da-9c9b2f1146cd
+    355e813053a29f3d: !<reference> 60a8e0ce-168e-4207-9f83-a7bd0ae18b28
+    4e6c8797971782b8: !<reference> 5392fdca-ff6b-4e58-b85a-f6252e9361ed
+    58b4dab71ac8d8e3: !<reference> 7c9c47cf-f367-4bf6-b943-e8f1998a3c5b
+    624f6792bd6e379e: !<reference> 32e12cc1-e3ba-42d7-ac29-8a339b258044
+    71a9f41596f2b225: !<reference> 0dbfa6ac-ddd4-4147-8926-084056d1691d
+    7480ffd7b2181da0: !<reference> dc6c5e6e-25ff-475c-bd72-ce00ef4e9390
+    7a0dd5cd69df73fa: !<reference> a838e325-2dde-4057-9837-44cc35b36ad0
+    8bfe2188e0c3926b: !<reference> e8ea5f1a-737e-4884-8063-28196fc7a6f6
+    Materials/Mora: !<reference> 0a35d31e-2624-4056-bd4a-5f42b2e4ba68
+    Materials/Mora|Mora|GraphPassInfo: !<reference> 56df2b48-90d1-46fe-8aee-6563c4c0d796
+    Meshes/Mesh.006: !<reference> fabb512e-f825-4684-84b6-cebde6aeda70
+    Meshes/Mesh.007: !<reference> 5df94a90-21a6-486f-8063-411dad7d6ea6
+    Meshes/Mesh.008: !<reference> 40ac8686-985a-4d83-80b2-5bde5c0ef6f2
+    Meshes/Mesh.009: !<reference> 9ded2d08-ac74-4ebd-96d8-4e75c606d3fc
+    Meshes/Mesh.010: !<reference> 50312c8a-040b-4e16-a4d0-8f43bb665e01
+    Scene: !<reference> d3b0ca42-a04d-40e3-a919-f433f86f049c
+    c87a39d37f671ee7: !<reference> 906e7f73-b6b6-4421-af55-324194f298d5
+    dc02f0733cc5d23c: !<reference> 19001b66-909f-46e8-bc23-2adac27d6058
+    eb8cb0f13664ca19: !<reference> 36e11b0c-6e5d-467c-80c8-a2d4a43410cd
+    f0fc9aebaff99a74: !<reference> 29a5ee0b-ba9b-4c85-9404-5e1a7304d49b
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> d3b0ca42-a04d-40e3-a919-f433f86f049c
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> db63beba-4760-416e-920e-22a9241be4da
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBased
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<SingleCompressionSettings>
+        CompressorName: None
+        CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/0dbfa6ac-ddd4-4147-76d9-f7bfa92e96e2>
+  PrefabRemaps:
+    []
+  Name: Mesh.008
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0a35d31e-2624-4056-bd4a-5f42b2e4ba68
+  Mesh: !<reference> 40ac8686-985a-4d83-80b2-5bde5c0ef6f2
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/19001b66-909f-46e8-43dc-d5253d829fa7>
+  PrefabRemaps:
+    []
+  Name: Mora_2_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.043507, y: -1.806720, z: -17.177225}
+    Rotation: {x: -180.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> dc6c5e6e-25ff-475c-428d-31ff10b16c6f
+- !<SceneObject/29a5ee0b-ba9b-4c85-6bfb-a1e58cfb2b64>
+  PrefabRemaps:
+    []
+  Name: Coin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.043507, y: 1.204489, z: 0.575275}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0dbfa6ac-ddd4-4147-76d9-f7bfa92e96e2
+- !<SceneObject/32e12cc1-e3ba-42d7-53d6-75cc64da7fbb>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5392fdca-ff6b-4e58-47a5-09dad16c9e12
+  Components:
+    []
+- !<SceneObject/36e11b0c-6e5d-467c-7f37-5d2b5bcbef32>
+  PrefabRemaps:
+    []
+  Name: Mora
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -12.143219, y: -0.026146, z: 0.158163}
+    Rotation: {x: 90.000000, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 29a5ee0b-ba9b-4c85-6bfb-a1e58cfb2b64
+    - !<own> 7c9c47cf-f367-4bf6-46bc-170e6675c3a4
+    - !<own> e6135d85-b746-45c7-5a08-4a14f98e0480
+    - !<own> e8ea5f1a-737e-4884-7f9c-d7e690385909
+    - !<own> 19001b66-909f-46e8-43dc-d5253d829fa7
+  Components:
+    []
+- !<SceneObject/5392fdca-ff6b-4e58-47a5-09dad16c9e12>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d1e678bd-5c20-4f57-5625-6364d0eeb932
+  Components:
+    []
+- !<RenderMeshVisual/60a8e0ce-168e-4207-607c-5842f51e74d7>
+  PrefabRemaps:
+    []
+  Name: Mesh.006
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0a35d31e-2624-4056-bd4a-5f42b2e4ba68
+  Mesh: !<reference> fabb512e-f825-4684-84b6-cebde6aeda70
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/7c9c47cf-f367-4bf6-46bc-170e6675c3a4>
+  PrefabRemaps:
+    []
+  Name: Detail
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.065259, y: -31.770912, z: 19.587107}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> dc061fb0-697c-4256-4534-f0290e31fb8d
+- !<RenderMeshVisual/906e7f73-b6b6-4421-50aa-cdbe6b0d672a>
+  PrefabRemaps:
+    []
+  Name: Mesh.010
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0a35d31e-2624-4056-bd4a-5f42b2e4ba68
+  Mesh: !<reference> 50312c8a-040b-4e16-a4d0-8f43bb665e01
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a838e325-2dde-4057-67c8-bb33ca4c952f>
+  PrefabRemaps:
+    []
+  Name: Mora1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 32e12cc1-e3ba-42d7-53d6-75cc64da7fbb
+  Components:
+    []
+- !<SceneObject/d1e678bd-5c20-4f57-5625-6364d0eeb932>
+  PrefabRemaps:
+    []
+  Name: Genshin_Impact_Primo_Mora_Stardust_by_Alexz_art
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.055981, y: -0.000791, z: -0.000131}
+    Rotation: {x: 90.000000, y: -0.000000, z: 0.000000}
+    Scale: {x: 0.010000, y: 0.010000, z: 0.010000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 36e11b0c-6e5d-467c-7f37-5d2b5bcbef32
+  Components:
+    []
+- !<ObjectPrefabAssetData/db63beba-4760-416e-920e-22a9241be4da>
+  Prototype: !<ObjectOwner/7944cfc0-3ed9-4570-bd28-d6272ca0012d>
+    PackagePath: ""
+    objects:
+      - !<own> a838e325-2dde-4057-67c8-bb33ca4c952f
+- !<RenderMeshVisual/dc061fb0-697c-4256-4534-f0290e31fb8d>
+  PrefabRemaps:
+    []
+  Name: Mesh.007
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0a35d31e-2624-4056-bd4a-5f42b2e4ba68
+  Mesh: !<reference> 5df94a90-21a6-486f-8063-411dad7d6ea6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/dc6c5e6e-25ff-475c-428d-31ff10b16c6f>
+  PrefabRemaps:
+    []
+  Name: Mesh.009
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0a35d31e-2624-4056-bd4a-5f42b2e4ba68
+  Mesh: !<reference> 9ded2d08-ac74-4ebd-96d8-4e75c606d3fc
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e6135d85-b746-45c7-5a08-4a14f98e0480>
+  PrefabRemaps:
+    []
+  Name: Detail_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.065259, y: 31.168669, z: -19.874744}
+    Rotation: {x: -180.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 906e7f73-b6b6-4421-50aa-cdbe6b0d672a
+- !<SceneObject/e8ea5f1a-737e-4884-7f9c-d7e690385909>
+  PrefabRemaps:
+    []
+  Name: Mora_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.043507, y: 1.204476, z: 16.889587}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 60a8e0ce-168e-4207-607c-5842f51e74d7
